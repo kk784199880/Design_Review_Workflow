@@ -1,0 +1,232 @@
+{
+  "batch_id": "REPAIR-BATCH-04",
+  "repair_version": "v0.5.4",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 0,
+  "papers_with_abstract_only": 5,
+  "papers_metadata_only": 0,
+  "url_access_result": "NOT_ATTEMPTED",
+  "url_access_note": "All records use recovered abstracts from OpenAlex API. No URL access attempted for this repair batch.",
+  "evidence_source_version": "v0.5.4_repaired",
+  "notes": "Repair batch 04: 5 records with abstracts recovered via OpenAlex API (v0.5.3). All readings are abstract_only. No full text available.",
+  "records": [
+    {
+      "literature_id": "REPAIR-04-01",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (756 chars). Korean-language abstract. No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This study applies Product-Service System (PSS) design methodology to improve hair care product-service design for senior men (men in their 50s with high purchasing power). Through literature review, market analysis, user surveys and in-depth interviews, stakeholder mapping, persona modeling, user journey mapping, and E3 Value analysis, the study proposes a package design with fonts/colors/infographics tailored for senior visual characteristics, a portable tube container, and a smart hair care app service concept connecting consumers with professional advisors.",
+      "methodology_extracted": "PSS design methodology; literature review and theoretical examination; market analysis and brand product-service survey; user surveys and in-depth interviews with men in their 50s; stakeholder mapping and persona modeling; user journey mapping; E3 Value analysis; prototype development and user review.",
+      "key_findings": [
+        "Package design with senior-appropriate fonts, colors, and infographics was proposed",
+        "Portable tube-type container was designed for senior convenience",
+        "Smart hair care app service concept links hair condition data input to professional advisor recommendations",
+        "PSS design methodology effectively integrates product and service elements for senior-focused solutions"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — Korean language abstract; full design details not accessible",
+        "Focused on Korean senior men in their 50s — cultural and demographic specificity limits generalizability",
+        "No quantitative evaluation of proposed design solutions reported"
+      ],
+      "relevance_to_sustainable_industrial_design": "Moderate relevance — demonstrates PSS methodology application in a specific product category. More relevant to inclusive/universal design than sustainability per se. The PSS methodology is transferable.",
+      "evidence_claims": [
+        {
+          "claim": "PSS design methodology can effectively integrate product and service elements for user-centered solutions",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "E3 Value analysis and user journey mapping are effective tools within the PSS design process",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Korean-language paper with recovered abstract. PSS methodology details and user research findings need verification. Relevance to sustainability is indirect."
+    },
+    {
+      "literature_id": "REPAIR-04-02",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (827 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper discusses fashion as the second most destructive industry after oil and examines circular economy approaches in fashion and textiles. It references the EU European Clothing Action Plan (ECAP) aiming to improve textile sustainability from design to end-of-use by 2019. The paper notes that up to 95% of textiles landfilled each year could be recycled and highlights growing consumer concern about social and environmental impact of purchases.",
+      "methodology_extracted": "Review of fashion industry environmental impact; analysis of EU Clothing Action Plan; examination of circular economy approaches in fashion/textiles; discussion of consumer attitudes toward sustainable purchases.",
+      "key_findings": [
+        "Fashion is the second most destructive industry after oil environmentally",
+        "Up to 95% of textiles landfilled each year could be recycled",
+        "The EU European Clothing Action Plan aims to improve textile sustainability across the life cycle",
+        "Growing consumer concern about sustainability is driving business interest in waste efficiency"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — specific circular design strategies and case studies not detailed",
+        "Statistics cited (95% recyclable) need verification against original source",
+        "ECAP target year (2019) has passed — outcomes unknown from abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevant to 'fashion/textile sustainability' and 'circular economy' clusters. Provides context on the fashion industry's environmental impact and policy responses, though less focused on industrial/product design methodology.",
+      "evidence_claims": [
+        {
+          "claim": "Fashion is the second most destructive industry after oil environmentally",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Up to 95% of textiles landfilled annually could be recycled",
+          "evidence_level": "abstract_only",
+          "confidence": 0.4,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Growing consumer concern about sustainability is driving business interest in waste-efficient practices",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Key statistics (95% recyclable rate) need verification. Policy outcomes and specific circular strategies not detailed. Evidence more suitable for context/trend rather than core claims."
+    },
+    {
+      "literature_id": "REPAIR-04-03",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1150 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper proposes a low carbon design approach using multigraph and colour marking to address carbon footprint uncertainty from unknown product material decisions. A Weighted Edge-Coloured Graph (WECG) is proposed for multi-stage product low carbon design across the product life cycle. An algorithm using breadth-first search and graph colouring finds and ranks optimal design solutions, demonstrated through a robot design case study.",
+      "methodology_extracted": "Weighted Edge-Coloured Graph (WECG) for low carbon design; multi-stage product life cycle model; breadth-first search algorithm for ideal solution set; graph colouring for feasibility checking; solution ranking; case study: robot design.",
+      "key_findings": [
+        "WECG effectively models multi-stage product low carbon design with multiple weights per edge",
+        "Breadth-first search combined with graph colouring can identify feasible low-carbon design solutions",
+        "Product material solution uncertainty is a key challenge in carbon footprint estimation",
+        "Robot design case study demonstrates the methodology's applicability"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — algorithm complexity and quantitative carbon reduction results not verifiable",
+        "Single case study (robot) limits generalizability",
+        "Computational feasibility for complex products with many components unknown"
+      ],
+      "relevance_to_sustainable_industrial_design": "Contributes a computational methodology for low-carbon product design to the 'carbon footprint' and 'design optimization' clusters. The WECG approach provides a mathematical framework potentially applicable to other product types.",
+      "evidence_claims": [
+        {
+          "claim": "Weighted Edge-Coloured Graph (WECG) can model multi-stage product low carbon design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Breadth-first search with graph colouring identifies feasible low-carbon design solution sets",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Algorithm validation and quantitative results need verification from full text. Generalizability beyond the robot case study unknown."
+    },
+    {
+      "literature_id": "REPAIR-04-04",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (890 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper explores how open design can contribute to implementing the circular economy in UK fashion and textiles, noting that approximately 10,000 garments are disposed of every ten minutes in the UK. It examines new models and systems of production to support a circular economy in textiles, proposing a vision for circular economic models that adopt open design approaches in fashion and textile production.",
+      "methodology_extracted": "Exploration of open design and circular economy concepts in UK fashion/textile context; examination of production models and systems; development of a vision for circular economic models adopting open design approaches.",
+      "key_findings": [
+        "Approximately 10,000 garments are disposed of every ten minutes in the UK",
+        "Open design approaches can contribute to implementing circular economy in fashion and textiles",
+        "New models and systems of production are needed for circular textile economies"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — specific open design frameworks and their validation not detailed",
+        "UK-specific context — international applicability unknown",
+        "Vision-level paper — may lack empirical implementation evidence"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevant to 'open design' and 'circular fashion' clusters. Introduces open design as a strategy for circular economy implementation. More vision/concept oriented than empirical.",
+      "evidence_claims": [
+        {
+          "claim": "Open design approaches can contribute to implementing the circular economy in fashion and textiles",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "New models and systems of production are needed to support circular economy in textiles",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Vision/conceptual paper — specific implementation evidence and case studies not available from abstract. Open design framework details need verification."
+    },
+    {
+      "literature_id": "REPAIR-04-05",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (734 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper examines how a Circular Material Library can serve as a user-oriented design tool to promote regional circular economy, innovation, and competencies in companies. Unlike existing material libraries, the Circular Material Library focuses specifically on available recycled materials. The paper argues that increased understanding of materials through this tool can create new symbiosis products and industrial symbiosis networks, particularly benefiting SMEs.",
+      "methodology_extracted": "Examination of Circular Material Library concept as a user-oriented design tool; analysis differentiated from existing material libraries by focusing on recycled materials; assessment of potential for regional circular economy and industrial symbiosis.",
+      "key_findings": [
+        "A Circular Material Library focusing on recycled materials differs from existing general material libraries",
+        "Such a tool can promote regional circular economy, innovation, and competencies",
+        "New symbiosis products and industrial networks can emerge from increased material understanding",
+        "SMEs would particularly benefit from this public tool"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — library structure, implementation, and case studies not detailed",
+        "No empirical validation of the tool's effectiveness reported in abstract",
+        "Regional focus — scalability to different contexts unknown"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevant to 'material libraries' and 'circular design tools' clusters. Proposes a practical design tool for circular material selection. More tool-concept than empirical research.",
+      "evidence_claims": [
+        {
+          "claim": "A Circular Material Library focused on recycled materials can serve as a user-oriented design tool for circular economy",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Such a tool would particularly benefit SMEs in creating new symbiosis products and industrial networks",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Tool concept paper — empirical validation, case studies, and implementation results not available from abstract."
+    }
+  ]
+}

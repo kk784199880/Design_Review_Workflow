@@ -1,0 +1,83 @@
+# Search sources configuration
+# Defines available databases and their query parameters
+
+sources:
+
+  OpenAlex:
+    enabled: true
+    type: "api"
+    api_endpoint: "https://api.openalex.org/works"
+    rate_limit_rps: 2.0
+    max_results: 200
+    requires_key: false
+    notes: "Open access, free tier, no API key required"
+    default_params:
+      per_page: 100
+      sort: "cited_by_count:desc"
+
+  Crossref:
+    enabled: true
+    type: "api"
+    api_endpoint: "https://api.crossref.org/works"
+    rate_limit_rps: 1.0
+    max_results: 200
+    requires_key: false
+    polite_pool: true  # Use polite pool
+    notes: "Open access, polite pool recommended"
+    default_params:
+      rows: 100
+      sort: "relevance"
+
+  Semantic_Scholar:
+    enabled: true
+    type: "api"
+    api_endpoint: "https://api.semanticscholar.org/graph/v1/paper/search"
+    rate_limit_rps: 1.0
+    max_results: 200
+    requires_key: false
+    api_key_env: "SEMANTIC_SCHOLAR_API_KEY"
+    notes: "Free tier available, API key increases rate limit"
+    default_params:
+      limit: 100
+      fields: "title,authors,year,abstract,externalIds,citationCount,openAccessPdf,publicationTypes,journal"
+
+  Unpaywall:
+    enabled: true
+    type: "api"
+    api_endpoint: "https://api.unpaywall.org/v2/"
+    rate_limit_rps: 0.5
+    max_results: 200
+    requires_key: true
+    email_env: "UNPAYWALL_EMAIL"
+    notes: "Requires email for API access"
+    default_params: {}
+
+  Web_of_Science:
+    enabled: false
+    type: "manual_template"
+    notes: "Requires institutional subscription. Use manual search and export."
+    export_format: ["bibtex", "ris", "excel"]
+
+  Scopus:
+    enabled: false
+    type: "manual_template"
+    notes: "Requires institutional subscription. Use manual search and export."
+    export_format: ["bibtex", "ris", "csv"]
+
+  Google_Scholar:
+    enabled: false
+    type: "manual_template"
+    notes: "No official API. Manual search recommended or third-party tools."
+    export_format: ["bibtex"]
+
+  CNKI:
+    enabled: false
+    type: "manual_import"
+    notes: "Chinese database. Manual import via exported Excel/BibTeX/RIS."
+    export_format: ["excel", "bibtex", "ris"]
+
+  Local_Import:
+    enabled: true
+    type: "file_import"
+    supported_formats: ["excel", "csv", "bibtex", "ris", "json"]
+    notes: "Import user-provided metadata files."

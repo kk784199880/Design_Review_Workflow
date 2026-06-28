@@ -1,0 +1,203 @@
+{
+  "batch_id": "BATCH-03",
+  "pilot_version": "v0.5.2",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 5,
+  "papers_downgraded_to_abstract": 2,
+  "papers_weak_abstract_only": 0,
+  "papers_metadata_only": 3,
+  "url_access_result": "ALL_URLS_BLOCKED",
+  "url_access_note": "All OA PDF URLs could not be accessed due to network restrictions. Papers downgraded per abstract quality.",
+  "notes": "v0.5.2 batch processing. URLs blocked → all papers processed at abstract/weak/metadata level. No full-text claims.",
+  "records": [
+    {
+      "literature_id": "LIT-03-01",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "full_text_url_available__downgraded_to_abstract",
+      "reading_level_note": "URL access attempted — blocked (network restrictions). Abstract is 1826 chars — sufficient for abstract_only reading.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "adequate",
+      "summary_2_3_sentences": "Ecodesign is an approach to design of a product with special consideration for the environmental impacts of the product during its whole lifecycle. This paper describes barriers and success factor to implement eco-design in functional textile design. In this paper, the main area of biomimicry in design will be presented and examples will be discussed.",
+      "methodology_extracted": "Methods identified from abstract: Survey, Analysis, Approach, Using. Full methodology details not accessible (abstract-only reading).",
+      "key_findings": [
+        "The analysis of all examples of biomimetic fixtures shows that all of these products are a synergy once between innovation and functionality, once between ecology and technology, and again between the",
+        "This has led to biomimetic products that differ in the raw material, the way of manufacturing, techniques, ornamentation that show the synergy between nature on one hand, and on the other innovation, "
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — methods, sample size, and detailed results not fully accessible",
+        "URL blocked — full text cannot be accessed for verification"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevance: high. Theme: Design Creativity. Signals present: sustainability/circularity theme. Inclusion reason: title_core_phrase. ",
+      "evidence_claims": [
+        {
+          "claim": "Ecodesign is an approach to design of a product with special consideration for the environmental impacts of the product during its whole lifecycle.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "This paper describes barriers and success factor to implement eco-design in functional textile design.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "The designing phase is critical for the integration of environment issue.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Ecodesign is an early stage of a design.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": false,
+      "manual_check_reason": ""
+    },
+    {
+      "literature_id": "LIT-03-02",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "full_text_url_available__downgraded_to_abstract",
+      "reading_level_note": "URL access attempted — blocked (network restrictions). Abstract is 605 chars — sufficient for abstract_only reading.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "adequate",
+      "summary_2_3_sentences": "AbstractWhen using product-service systems as a business model, new product development challenges and opportunities arise. Due to the possibility of customizing the product fleet depending on the user-scenarios, more product variants are possible and often necessary. This results in a robust and simultaneously flexible design environment.",
+      "methodology_extracted": "Methods identified from abstract: Simulation, Framework, Model, Approach, Using. Full methodology details not accessible (abstract-only reading).",
+      "key_findings": [
+        "This results in a robust and simultaneously flexible design environment."
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — methods, sample size, and detailed results not fully accessible",
+        "URL blocked — full text cannot be accessed for verification"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevance: high. Theme: Design Workflow and Practice. Signals present: specific circular design strategy. Inclusion reason: title_core_phrase; design_journal_general:proceedings of the design soci; pss_durability_signal. ",
+      "evidence_claims": [
+        {
+          "claim": "AbstractWhen using product-service systems as a business model, new product development challenges and opportunities arise.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Due to the possibility of customizing the product fleet depending on the user-scenarios, more product variants are possible and often necessary.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Therefore, this paper presents an approach for the automated functionality and design optimization for user scenario specific use cases.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "The approach combines an optimization framework with a functional simulation model and a generative design approach CAD model.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": false,
+      "manual_check_reason": ""
+    },
+    {
+      "literature_id": "LIT-03-03",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Evolution of design for sustainability: From product design to design for system innovations and transitions'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Evolution of design for sustainability: From product design to design for system innovations and tra'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Evolution of design for sustainability: From product design to design for system innovations and tra' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-03-04",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Circular Product Design. A Multiple Loops Life Cycle Design Approach for the Circular Economy'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Circular Product Design. A Multiple Loops Life Cycle Design Approach for the Circular Economy'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Circular Product Design. A Multiple Loops Life Cycle Design Approach for the Circular Economy' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-03-05",
+      "corrected_ai_reading_level": "metadata_only",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Life cycle assessment and eco-design of smart textiles: The importance of material selection demonstrated through e-textile product redesign'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Life cycle assessment and eco-design of smart textiles: The importance of material selection demonst'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Life cycle assessment and eco-design of smart textiles: The importance of material selection demonst' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    }
+  ]
+}

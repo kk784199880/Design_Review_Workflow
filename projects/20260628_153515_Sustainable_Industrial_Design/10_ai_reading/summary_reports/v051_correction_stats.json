@@ -1,0 +1,16 @@
+{
+  "total": 50,
+  "old_full_text": 40,
+  "old_core_evidence": 40,
+  "old_ft_downloaded": 16,
+  "old_ft_url": 24,
+  "new_full_text": 0,
+  "new_full_text_url_available": 40,
+  "new_abstract_only": 1,
+  "new_metadata_only": 9,
+  "new_core_evidence": 0,
+  "new_supporting_evidence": 28,
+  "new_trend_only": 13,
+  "new_metadata_only_evidence": 9,
+  "pdfs_on_disk": 0
+}

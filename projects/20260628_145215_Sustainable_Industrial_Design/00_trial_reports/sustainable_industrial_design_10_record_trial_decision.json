@@ -1,0 +1,14 @@
+{
+  "trial_topic": "工业设计视角下的可持续设计",
+  "max_results": 10,
+  "sample_data_count": 0,
+  "direction_drift_count": 1,
+  "direction_drift_rate": 0.05,
+  "final_candidate_pool": 5,
+  "ai_reading_pool": 5,
+  "full_text_available_count": 18,
+  "abstract_only_count": 0,
+  "metadata_only_count": 2,
+  "recommendation": "PROCEED_TO_100_RECORD_TRIAL",
+  "main_reason": "sample_data=0, years in range, drift=5.0% <=30%, 10/20 on-topic"
+}

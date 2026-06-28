@@ -1,0 +1,150 @@
+# AI Literature Reading — Batch 07
+
+## STRICT READING RULES
+
+You MUST follow these rules exactly. Violation of any rule invalidates the response.
+
+1. ONLY use the metadata, abstract, and full-text content PROVIDED below. Do NOT invent or infer any information not present in the supplied data.
+2. Do NOT fabricate DOIs, authors, journals, years, or any bibliographic data.
+3. If AI Reading Level = full_text: you MAY extract methods, sample size, results, conclusions, limitations.
+4. If AI Reading Level = abstract_only: you MUST ONLY summarize from the abstract. You MUST state "Abstract-only reading — full text not accessed" in every claim.
+5. If AI Reading Level = metadata_only: you MUST ONLY use this paper for trend statistics. It CANNOT be used as core evidence. Mark all claims as "metadata_only — not for evidence synthesis".
+6. EVERY claim MUST include a literature_id reference.
+7. EVERY claim MUST include a confidence score (0.0 to 1.0).
+8. If uncertain about ANY claim, set needs_manual_check = true.
+9. Output STRICT JSON ONLY. No markdown. No explanatory text. No code blocks. Just the raw JSON.
+
+## OUTPUT FORMAT
+
+```json
+{
+  "batch_id": "BATCH-07",
+  "reading_date": "2026-06-28",
+  "records": [
+    {
+      "literature_id": "LIT-07-NN",
+      "reading_level_used": "full_text | abstract_only | metadata_only",
+      "reading_level_note": "Explanation of what was actually accessible",
+      "summary_2_3_sentences": "Concise summary of the paper's contribution",
+      "methodology_extracted": "Methods identified (only if full_text or stated in abstract)",
+      "key_findings": ["Finding 1", "Finding 2"],
+      "limitations_identified": ["Limitation 1"] or [],
+      "relevance_to_sustainable_industrial_design": "How this paper contributes",
+      "evidence_claims": [
+        {
+          "claim": "Specific claim text",
+          "confidence": 0.0_to_1.0,
+          "source_location": "abstract | full_text_section | cannot_verify",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": false,
+      "manual_check_reason": "Only if true, explain why"
+    }
+  ]
+}
+```
+
+## RECORDS FOR BATCH 07
+
+[
+  {
+    "literature_id": "LIT-07-01",
+    "title": "Sustainable product design through water themes: a case study of concepts of the Japan Design Foundation",
+    "authors": "Edilson Shindi Ueda",
+    "year": "2020",
+    "journal_venue": "International Journal of Sustainable Design",
+    "DOI": "10.1504/ijsdes.2020.112107",
+    "abstract": "nan",
+    "keywords": "nan",
+    "full_text_acquisition_status": "metadata_only",
+    "full_text_source": "none",
+    "ai_reading_level": "metadata_only",
+    "evidence_use_level": "metadata_only",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "http://www.inderscienceonline.com/doi/full/10.1504/IJSDES.2020.112107",
+    "review_theme": "Unclassified",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase"
+  },
+  {
+    "literature_id": "LIT-07-02",
+    "title": "From an Ecodesign Guide to a Sustainable Design Guide : Complementing Social Aspects of Sustainable Product Design Guidelines",
+    "authors": "Sehun Oh",
+    "year": "2017",
+    "journal_venue": "Archives of Design Research",
+    "DOI": "10.15187/adr.2017.05.30.2.47",
+    "abstract": "nan",
+    "keywords": "nan",
+    "full_text_acquisition_status": "full_text_url_available",
+    "full_text_source": "openalex",
+    "ai_reading_level": "full_text",
+    "evidence_use_level": "core_evidence",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "nan",
+    "review_theme": "Unclassified",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase; design_journal_sustainability:archives of design research"
+  },
+  {
+    "literature_id": "LIT-07-03",
+    "title": "Makigami in the Product Development Process – Using a Lean Methodology to Integrate Sustainable and Circular Product Design",
+    "authors": "nan",
+    "year": "2023",
+    "journal_venue": "Industry 4.0 Science",
+    "DOI": "10.30844/i4se.23.1.64",
+    "abstract": "nan",
+    "keywords": "nan",
+    "full_text_acquisition_status": "full_text_url_available",
+    "full_text_source": "openalex",
+    "ai_reading_level": "full_text",
+    "evidence_use_level": "core_evidence",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "nan",
+    "review_theme": "Unclassified",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase"
+  },
+  {
+    "literature_id": "LIT-07-04",
+    "title": "A Study on the Senior Men’s Hair Care Product-Service Design Utilizing Product-Service System Design Methodology",
+    "authors": "Hong Seok Seo",
+    "year": "2022",
+    "journal_venue": "Korea Institute of Design Research Society",
+    "DOI": "10.46248/kidrs.2022.1.59",
+    "abstract": "nan",
+    "keywords": "nan",
+    "full_text_acquisition_status": "metadata_only",
+    "full_text_source": "none",
+    "ai_reading_level": "metadata_only",
+    "evidence_use_level": "metadata_only",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "nan",
+    "review_theme": "Design Workflow and Practice",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase; design_journal_general:korea institute of design rese; pss_durability_signal"
+  },
+  {
+    "literature_id": "LIT-07-05",
+    "title": "Research associated with fusion and acceptance of Eco-Transformers design that incorporates Eco-design concept - Focusing on the fusion of product design and urban space -",
+    "authors": "심수연; 김희현",
+    "year": "2015",
+    "journal_venue": "Journal of Digital Design",
+    "DOI": "10.17280/jdd.2015.15.2.052",
+    "abstract": "nan",
+    "keywords": "nan",
+    "full_text_acquisition_status": "full_text_url_available",
+    "full_text_source": "openalex",
+    "ai_reading_level": "full_text",
+    "evidence_use_level": "core_evidence",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "nan",
+    "review_theme": "Human-AI Co-creation",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase"
+  }
+]
+
+---
+
+REMINDER: Output STRICT JSON ONLY. No markdown fences. No explanatory text. Start with { and end with }.

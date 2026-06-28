@@ -1,0 +1,236 @@
+{
+  "batch_id": "REPAIR-BATCH-03",
+  "repair_version": "v0.5.4",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 0,
+  "papers_with_abstract_only": 5,
+  "papers_metadata_only": 0,
+  "url_access_result": "NOT_ATTEMPTED",
+  "url_access_note": "All records use recovered abstracts from OpenAlex API. No URL access attempted for this repair batch.",
+  "evidence_source_version": "v0.5.4_repaired",
+  "notes": "Repair batch 03: 5 records with abstracts recovered via OpenAlex API (v0.5.3). All readings are abstract_only. No full text available.",
+  "records": [
+    {
+      "literature_id": "REPAIR-03-01",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (2370 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This systematic literature review examines how product designers identify and overcome technical, economic, and user experience (UX) barriers in Circular Economy Product-Service System (CE-PSS) design. From 4,096 Scopus results, 33 relevant papers were analyzed. Technical barriers are extensively studied with well-established tools (AI, Multi-Objective Optimisation, LCA), economic barriers have moderate attention, but only 3 papers addressed UX barriers — a critical gap that may explain low adoption rates of circular solutions.",
+      "methodology_extracted": "Systematic literature review using Scopus database; search: 'circular economy' AND design AND (guidelines OR method* OR framework); 4,096 initial results, 33 papers after rigorous screening; analysis across three research questions (technical, economic, UX barriers).",
+      "key_findings": [
+        "Technical barriers in CE-PSS design are extensively studied with established tools (AI, optimisation, LCA, modularity, repairability)",
+        "Economic barriers have moderate research attention through structured frameworks and business model simulations",
+        "Only 3 of 33 papers addressed UX barriers — a critical gap in CE-PSS design research",
+        "Current UX approaches rely on generalized heuristic tools that overlook emotional, cultural, and behavioural complexities"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — full review methodology and 33 paper details not accessible",
+        "Scopus-only search — may miss relevant non-Scopus publications",
+        "UX barrier analysis based on only 3 papers — very limited evidence base"
+      ],
+      "relevance_to_sustainable_industrial_design": "Highly relevant to 'CE-PSS design' and 'design barriers' clusters. Identifies a critical research gap (UX in circular design) that the review should highlight. The systematic nature provides credible evidence for the UX gap claim.",
+      "evidence_claims": [
+        {
+          "claim": "Technical barriers in CE-PSS design have well-established tools including AI, Multi-Objective Optimisation, and LCA",
+          "evidence_level": "abstract_only",
+          "confidence": 0.65,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Only 3 of 33 reviewed papers addressed UX barriers in CE-PSS design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.6,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Current UX approaches for circular design rely on generalized heuristic tools overlooking emotional, cultural, and behavioural complexities",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "The lack of UX investigation may explain low adoption rates of circular solutions",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "The 33-paper corpus details, screening criteria, and UX gap analysis methodology need verification from full text. Correlation between UX gap and adoption rates is speculative."
+    },
+    {
+      "literature_id": "REPAIR-03-02",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1441 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This study explores key considerations for using bio-based plastics in circular product development for durable applications. Through semi-structured interviews with product developers and a scoping literature review, eight key considerations were derived covering feedstock, regulations, material properties, mass balance, costs, consumer perception, recovery strategies, and biodegradability. Results highlight the importance of early-stage life cycle thinking and interdisciplinary collaboration.",
+      "methodology_extracted": "Semi-structured interviews with product developers; scoping literature review; derivation of eight key considerations across product life cycle; guidance development for product developers.",
+      "key_findings": [
+        "Eight key considerations for bio-based plastics in circular product development were identified",
+        "Early-stage life cycle thinking and interdisciplinary collaboration are critical for successful adoption",
+        "Bio-based plastics can contribute to circular product development when supported by dedicated investments in knowledge and time",
+        "Key dilemmas exist around feedstock selection, regulations, material properties, costs, and consumer perception"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — the eight considerations are not detailed in the recovered abstract",
+        "Interview sample size and participant demographics unknown",
+        "Focus on durable applications — findings may not apply to short-life products"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevant to 'bio-based materials' and 'circular product development' clusters. Provides practical guidance for designers considering bio-based plastics in circular products.",
+      "evidence_claims": [
+        {
+          "claim": "Eight key considerations span feedstock, regulations, material properties, costs, consumer perception, recovery, and biodegradability for bio-based plastics",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Early-stage life cycle thinking is important for successful use of bio-based plastics in circular products",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Bio-based plastics require dedicated investments in knowledge and time for effective circular product development",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "The eight specific considerations and interview findings not detailed in recovered abstract. Practical guidance content needs verification."
+    },
+    {
+      "literature_id": "REPAIR-03-03",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (988 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This preliminary paper reviews design competition concepts from the Japan Design Foundation focused on water themes. Designers' perceptions of water are studied from social, cultural, and environmental perspectives, finding strong skills in solving water-related problems such as conservation and protection. An original design concept system is identified — a hybrid of equipment exploring large-scale sustainable sea resources — and a concept mapping of the water theme is proposed, illustrated through a Mobile Greenhouse Farm System case study.",
+      "methodology_extracted": "Chronological review of Japan Design Foundation competition concepts on water themes; analysis of designers' perceptions from social, cultural, and environmental perspectives; concept mapping development; case study: Mobile Greenhouse Farm System.",
+      "key_findings": [
+        "Designers showed strong skills in solving water-related problems including conservation and protection",
+        "Innovative solutions were based on strategies such as innovative use of natural water resources and material selection",
+        "An original design concept system (hybrid of equipment) was identified exploring large-scale sustainable sea resources",
+        "Concept mapping of the water theme was developed and illustrated through a case study"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — full competition dataset and analysis methodology not accessible",
+        "Preliminary study — described as first in a series, so findings may be incomplete",
+        "Focus on water theme only — generalizability to other sustainability themes unknown"
+      ],
+      "relevance_to_sustainable_industrial_design": "Moderate relevance — contributes to 'design for water sustainability' niche. Demonstrates how design competitions can surface innovative sustainable design concepts. The concept mapping methodology may be transferable.",
+      "evidence_claims": [
+        {
+          "claim": "Designers demonstrate strong problem-solving skills for water-related sustainability issues",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Design competitions can surface innovative solutions using natural water resources and material selection strategies",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Preliminary study with limited scope. Competition dataset details and analysis rigor not verifiable from abstract."
+    },
+    {
+      "literature_id": "REPAIR-03-04",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (676 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper argues that companies succeed in sustainable product design by developing more integrated design processes rather than just acquiring new skill sets. Using in-depth case studies, it presents an Assess-Bridge-Create-Diffuse framework for building sustainability intelligence and life-cycle awareness into product design. The framework illustrates how organizations develop capacity to design products more sustainably through cross-functional interactions.",
+      "methodology_extracted": "In-depth case studies of organizations; development of Assess-Bridge-Create-Diffuse framework; analysis of introspective processes for building sustainable design capacity.",
+      "key_findings": [
+        "Companies succeed in sustainable product design through integrated cross-functional processes, not just new skills",
+        "The Assess-Bridge-Create-Diffuse framework builds sustainability intelligence into product design",
+        "Life-cycle awareness can be systematically integrated into the design process"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — case study details and framework validation not accessible",
+        "Number and type of organizations studied unknown from abstract",
+        "Framework implementation outcomes not reported"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevant to 'sustainable design process' and 'organizational design capability' clusters. The Assess-Bridge-Create-Diffuse framework offers a process model for integrating sustainability into design practice.",
+      "evidence_claims": [
+        {
+          "claim": "Integrated cross-functional design processes are more important than individual skill acquisition for sustainable product design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "An Assess-Bridge-Create-Diffuse framework can build sustainability intelligence and life-cycle awareness into product design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Case study evidence and framework validation methodology not verifiable from recovered abstract. Framework name suggests a process model but specifics unknown."
+    },
+    {
+      "literature_id": "REPAIR-03-05",
+      "corrected_ai_reading_level": "weak_abstract_only",
+      "reading_level_used": "weak_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index but only 221 chars — essentially just a citation header. Very limited abstract. No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.55,
+      "summary_2_3_sentences": "This short paper by Pruhs et al. proposes using Makigami, a lean methodology, to integrate sustainable and circular product design into the product development process. The recovered abstract contains only citation information and the journal reference, providing no substantive detail on methodology, findings, or application.",
+      "methodology_extracted": "Makigami (lean methodology) applied to product development process for integrating sustainable and circular product design. Details unknown from the minimal abstract.",
+      "key_findings": [
+        "Makigami methodology is proposed as a tool for integrating sustainability and circularity into product development"
+      ],
+      "limitations_identified": [
+        "CRITICAL: Recovered abstract is only 221 chars — essentially a citation, not an abstract",
+        "No methodology details, findings, or case study information available",
+        "Cannot assess paper quality, rigor, or relevance from this abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Potentially relevant as it proposes a lean methodology for sustainable/circular product design integration, but cannot be meaningfully assessed from the minimal recovered abstract.",
+      "evidence_claims": [
+        {
+          "claim": "Makigami lean methodology can be applied to integrate sustainable and circular product design into product development",
+          "evidence_level": "abstract_only",
+          "confidence": 0.25,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "CRITICAL: Abstract is essentially a citation (221 chars). This paper should be treated as near-metadata_only. The claim is based solely on the title and minimal abstract fragment."
+    }
+  ]
+}

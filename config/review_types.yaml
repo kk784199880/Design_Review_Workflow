@@ -1,0 +1,95 @@
+# Review types configuration
+# Defines available review methodologies and their default settings
+
+review_types:
+
+  "Systematic Review":
+    description: "Comprehensive, reproducible synthesis following PRISMA guidelines"
+    default_outline_en:
+      - "Introduction"
+      - "Methods"
+      - "Results"
+      - "Discussion"
+      - "Conclusion"
+    requires_prisma: true
+    requires_quality_assessment: true
+    min_screening_stages: 2
+    suggested_screening_tool: "PRISMA 2020 flow diagram"
+
+  "Scoping Review":
+    description: "Maps breadth of literature, identifies knowledge gaps"
+    default_outline_en:
+      - "Introduction"
+      - "Methodology"
+      - "Descriptive Results"
+      - "Thematic Synthesis"
+      - "Research Gaps"
+      - "Future Research Agenda"
+      - "Conclusion"
+    requires_prisma: false
+    requires_quality_assessment: false
+    min_screening_stages: 1
+    suggested_framework: "Arksey & O'Malley (2005)"
+
+  "Bibliometric Review":
+    description: "Quantitative analysis of publication patterns and trends"
+    default_outline_en:
+      - "Introduction"
+      - "Data Sources and Methods"
+      - "Publication Trends"
+      - "Citation Analysis"
+      - "Co-authorship Networks"
+      - "Keyword Co-occurrence"
+      - "Research Fronts"
+      - "Conclusion"
+    requires_prisma: false
+    requires_quality_assessment: false
+    suggested_tools: ["VOSviewer", "CiteSpace", "Bibliometrix"]
+
+  "Narrative Review":
+    description: "Traditional literature synthesis with thematic organization"
+    default_outline_en:
+      - "Introduction"
+      - "Background and Context"
+      - "Thematic Analysis"
+      - "Critical Discussion"
+      - "Future Directions"
+      - "Conclusion"
+    requires_prisma: false
+    requires_quality_assessment: false
+
+# Design-specific review templates
+design_review_templates:
+  thematic_areas:
+    - "Design education"
+    - "Design methodology"
+    - "Design cognition"
+    - "Human-computer interaction"
+    - "Product design"
+    - "Industrial design"
+    - "Graphic design"
+    - "Interaction design"
+    - "Service design"
+    - "Design thinking"
+    - "Participatory design"
+    - "Sustainable design"
+  suggested_theories:
+    - "Design thinking theory"
+    - "Constructivist learning theory"
+    - "Situated cognition"
+    - "Activity theory"
+    - "Cognitive load theory"
+    - "Self-determination theory"
+    - "Technology acceptance model"
+    - "Diffusion of innovation"
+    - "Communities of practice"
+  suggested_methods:
+    - "Design-based research"
+    - "Action research"
+    - "Case study"
+    - "Grounded theory"
+    - "Content analysis"
+    - "Survey research"
+    - "Experimental design"
+    - "Mixed methods"
+    - "Participatory design research"

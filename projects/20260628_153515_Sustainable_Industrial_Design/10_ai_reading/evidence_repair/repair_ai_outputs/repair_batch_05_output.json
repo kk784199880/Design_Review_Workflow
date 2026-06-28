@@ -1,0 +1,233 @@
+{
+  "batch_id": "REPAIR-BATCH-05",
+  "repair_version": "v0.5.4",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 0,
+  "papers_with_abstract_only": 5,
+  "papers_metadata_only": 0,
+  "url_access_result": "NOT_ATTEMPTED",
+  "url_access_note": "All records use recovered abstracts from OpenAlex API. No URL access attempted for this repair batch.",
+  "evidence_source_version": "v0.5.4_repaired",
+  "notes": "Repair batch 05: 5 records with abstracts recovered via OpenAlex API (v0.5.3). All readings are abstract_only. No full text available.",
+  "records": [
+    {
+      "literature_id": "REPAIR-05-01",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1390 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper develops a Total Quality Product in Life Cycle Assessment (TQLCA) method to assess product quality throughout its life cycle within the LCSA (life cycle-based sustainability assessment) framework. The TQLCA framework was developed in eight stages based on iterative Design Thinking (DT) and Life Cycle Assessment (LCA) methods, using a cradle-to-grave approach. It supports product development by evaluating design alternatives throughout their life cycle and can be adapted for specific industries, product groups, or individual products.",
+      "methodology_extracted": "Eight-stage framework development based on iterative Design Thinking (DT) and LCA methods; cradle-to-grave life cycle approach; integration with LCSA methods; framework adaptability for specific industries and products.",
+      "key_findings": [
+        "TQLCA method fills a gap in assessing product quality throughout the life cycle within LCSA",
+        "Eight-stage framework integrates Design Thinking with LCA for holistic product quality assessment",
+        "The framework supports evaluation of design alternatives across the entire product life cycle",
+        "TQLCA can be adapted for specific industries, product groups, or individual products"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — framework stages, validation, and case studies not detailed",
+        "No quantitative results or comparison with existing methods reported",
+        "Adaptability claims not verified with multi-industry examples"
+      ],
+      "relevance_to_sustainable_industrial_design": "Contributes to 'life cycle assessment' and 'design methodology' clusters. Proposes a novel integration of quality assessment with LCA for sustainable product development. The DT-LCA integration is methodologically relevant.",
+      "evidence_claims": [
+        {
+          "claim": "TQLCA method fills a gap in assessing product quality throughout the life cycle within LCSA",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "An eight-stage framework integrating Design Thinking with LCA can evaluate design alternatives throughout product life cycle",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Framework stages, validation methodology, and comparative performance data not available from recovered abstract."
+    },
+    {
+      "literature_id": "REPAIR-05-02",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1792 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper presents a sustainable server design developed within the CEDaCI (Circular Economy for the Data Centre Industry) project, addressing the growing resource demands of ~7 million global data centres expected to grow fivefold by 2030. Current server design focuses mainly on energy efficiency, neglecting circularity and embodied impacts. The paper proposes design recommendations based on the 2020 EU Circular Economy Action Plan, promoting best practices for circular data centre equipment design.",
+      "methodology_extracted": "CEDaCI project case study; analysis of data centre sector resource demands and recycling infrastructure gaps; application of EU Circular Economy Action Plan 2020 design requirements; development of sustainable server design recommendations.",
+      "key_findings": [
+        "~7 million data centres globally, expected to grow fivefold by 2030, creating massive resource demand",
+        "Current server design focuses on energy efficiency but neglects circularity and embodied impacts",
+        "Recycling infrastructure for data centre sectoral waste is lacking, wasting millions of tonnes of materials",
+        "EU Circular Economy Action Plan 2020 provides design requirements for circular data centre equipment"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — specific design recommendations and their validation not detailed",
+        "Single sector (data centres) — applicability to other product categories unknown",
+        "CEDaCI project outcomes and implementation results not reported in abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevant to 'circular product design' and 'sector-specific CE application' clusters. Provides a concrete industry case study of applying CE principles to product (server) design, demonstrating the gap between energy-efficiency focus and holistic circularity.",
+      "evidence_claims": [
+        {
+          "claim": "Current server design focuses on energy efficiency while neglecting circularity and embodied impacts",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Data centre sector waste recycling infrastructure is lacking, wasting millions of tonnes of materials",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "EU Circular Economy Action Plan 2020 provides applicable design requirements for circular data centre equipment",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "CEDaCI project methodology details and specific design recommendations not detailed in recovered abstract. Sector-specific statistics need verification."
+    },
+    {
+      "literature_id": "REPAIR-05-03",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1489 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper unpacks Sterling's concept of 'spimes' — a class of near-future sustainable manufactured objects designed for sustainable management throughout their entire lifecycle, making product obsolescence consequences explicit to users. It distinguishes spimes from current Internet-connected products, posits design criteria for spime objects, and evaluates a speculative design fiction called 'the Toaster for Life' that embodies these criteria. The paper uses speculative design to reflect on unsustainable people-product relationships.",
+      "methodology_extracted": "Conceptual analysis of Sterling's spimes concept; distinction from IoT products; development of spime design criteria; speculative design fiction creation and evaluation ('Toaster for Life' case); reflection on design fiction process.",
+      "key_findings": [
+        "Spimes are near-future sustainable objects designed for full lifecycle management, unlike current disposable products",
+        "Spimes differ from current IoT products by making obsolescence consequences explicit to users",
+        "Design criteria for spime objects were developed and embodied in the 'Toaster for Life' speculative design",
+        "Speculative design fiction can facilitate audience reflection on unsustainable product relationships"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — specific design criteria not detailed",
+        "Speculative/visionary nature — limited empirical evidence",
+        "Single design fiction case study — generalizability of spime concept unknown"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevant to 'speculative design' and 'sustainable product futures' clusters. Introduces the spimes concept as a vision for sustainable product design. More theoretical/futures-oriented than empirical.",
+      "evidence_claims": [
+        {
+          "claim": "Spimes concept provides a lens for speculating on more sustainable technological products with full lifecycle management",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Speculative design fiction can facilitate audience reflection on unsustainable people-product relationships",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Theoretical/speculative paper — empirical validation limited. Specific spime design criteria not detailed in abstract. Recovery via OpenAlex inverted index."
+    },
+    {
+      "literature_id": "REPAIR-05-04",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (2659 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper investigates the relationship between technological innovation and sustainable product design and manufacturing. Using an analytical approach, it examines concepts of technological innovation types and classification, sustainable development, sustainable design, and sustainable product. The research concludes that technological innovation plays a major role in achieving sustainable products, recommending that companies stimulate technological innovation through R&D activity support and activation.",
+      "methodology_extracted": "Analytical approach; review of technological innovation concepts, types, and classification; examination of sustainable development, sustainable design, and sustainable product concepts; synthesis of relationship between technological innovation and sustainable product design/manufacture.",
+      "key_findings": [
+        "Technological innovation has a major role in obtaining sustainable products",
+        "Creativity is driven by demand and achieved through exploitation of available environmental resources",
+        "R&D activity is the main driver of technological innovation",
+        "Companies should stimulate and apply technological innovation by supporting R&D activities"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — analytical methodology details and evidence base not accessible",
+        "Abstract is somewhat repetitive — may contain inverted index artifacts",
+        "Conceptual/review nature — limited empirical validation"
+      ],
+      "relevance_to_sustainable_industrial_design": "Moderate relevance — addresses the technology-sustainability nexus in product design. Provides conceptual framing for the role of innovation in sustainable design. More suitable as background/trend evidence.",
+      "evidence_claims": [
+        {
+          "claim": "Technological innovation plays a major role in achieving sustainable product design and manufacturing",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "R&D activity is the main driver of technological innovation for sustainable product development",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Conceptual paper — specific evidence linking innovation to sustainability outcomes not detailed. Abstract shows signs of repetition (possible inverted index artifact)."
+    },
+    {
+      "literature_id": "REPAIR-05-05",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1284 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper explores the development strategy of cultural and creative product design for Generation Z consumers based on participatory design philosophy. It examines how cultural and creative tourism products with cultural connotations and visual impact can attract consumer interactive experiences. The paper argues that design strategies should focus on consumer participatory design, emphasize cultural connotation and heritage, and attend to product quality and consumers' emotional experience.",
+      "methodology_extracted": "Analysis of cultural and creative product design strategies; focus on Generation Z consumer behavior and characteristics; application of participatory design philosophy; examination of cultural tourism product integration.",
+      "key_findings": [
+        "Generation Z consumers' needs and behavioral characteristics should drive cultural product design strategies",
+        "Participatory design approaches are gaining attention in the cultural and creative industry",
+        "Cultural and creative product design should emphasize cultural connotation, heritage, quality, and emotional experience",
+        "Traditional cultural brands are adjusting strategies to meet Generation Z consumption needs"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — specific design strategies and their validation not detailed",
+        "Focus on cultural/creative tourism products — applicability to industrial product design limited",
+        "No empirical data on Generation Z consumer response reported"
+      ],
+      "relevance_to_sustainable_industrial_design": "Low-moderate relevance — more focused on cultural/creative product marketing than sustainable industrial design. The participatory design approach is transferable, but the paper's core contribution is in cultural product strategy, not sustainability.",
+      "evidence_claims": [
+        {
+          "claim": "Participatory design approaches are effective for cultural and creative product development targeting Generation Z",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Cultural product design should emphasize cultural connotation, heritage, quality, and emotional experience",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Limited relevance to sustainable industrial design — more about cultural product marketing. Specific participatory design methods and Generation Z response data not available."
+    }
+  ]
+}

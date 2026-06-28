@@ -1,0 +1,13 @@
+{
+  "total_batches": 10,
+  "total_records": 50,
+  "by_reading_level": {
+    "full_text": 0,
+    "downgraded_to_abstract": 17,
+    "abstract_only": 1,
+    "weak_abstract_only": 0,
+    "metadata_only": 32
+  },
+  "needs_manual_check": 40,
+  "total_claims": 99
+}

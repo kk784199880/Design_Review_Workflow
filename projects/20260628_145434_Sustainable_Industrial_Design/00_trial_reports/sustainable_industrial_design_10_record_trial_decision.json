@@ -1,0 +1,66 @@
+{
+  "trial_topic": "工业设计视角下的可持续设计",
+  "trial_date": "2026-06-28T14:56:00",
+  "project_id": "20260628_145434_Sustainable_Industrial_Design",
+  "max_results_per_source": 10,
+  "sample_data_count": 0,
+  "retrieval_summary": {
+    "openalex_returned": 10,
+    "crossref_returned": 10,
+    "semantic_scholar_returned": 0,
+    "api_failed_or_rate_limited": 1,
+    "total_before_dedup": 20,
+    "duplicates_removed": 0,
+    "final_after_dedup": 20
+  },
+  "data_validity": {
+    "doi_valid": 20,
+    "doi_missing": 0,
+    "requested_year_range": "2015-2026",
+    "actual_year_range": "2015-2024",
+    "out_of_range_records": 0
+  },
+  "candidate_pools": {
+    "final_candidate_pool": 4,
+    "ai_reading_pool": 4,
+    "manual_review_pool": 11,
+    "excluded_pool": 5,
+    "relevance_high": 0,
+    "relevance_medium": 4,
+    "relevance_low": 11,
+    "relevance_exclude": 5
+  },
+  "full_text_acquisition": {
+    "full_text_downloaded": 0,
+    "full_text_url_available": 18,
+    "abstract_only": 0,
+    "metadata_only": 2,
+    "inaccessible_full_text": 0
+  },
+  "direction_drift": {
+    "on_topic_total": 11,
+    "on_topic_crossref": 10,
+    "on_topic_openalex": 1,
+    "mixed": 0,
+    "drift_count": 2,
+    "unclear_count": 7,
+    "drift_rate": 0.10,
+    "crossref_precision": 1.0,
+    "openalex_precision": 0.10
+  },
+  "recommendation": "PROCEED_TO_100_RECORD_TRIAL",
+  "main_reason": "sample_data=0, years in range 2015-2024, drift=10.0% <=30%, Crossref returns 10/10 on-topic industrial design papers, overall 11/20 (55%) clearly relevant to industrial/product/eco/circular design.",
+  "prerequisites_for_100": [
+    "Add Semantic Scholar API key to .env",
+    "Add 'food', 'nutrition', 'clinical', 'patient' to exclude keywords",
+    "Increase Crossref per-source limit to 50",
+    "Reduce OpenAlex per-source limit to 10-20 or use stricter AND query",
+    "Review relevance scorer tuning for industrial design domain"
+  ],
+  "query_evolution": {
+    "run_1_openalex_query": "OR-only with citation sort",
+    "run_1_result": "9/10 medical papers returned",
+    "run_2_openalex_query": "AND-structured: (design terms) AND (sustainability terms)",
+    "run_2_result": "Improved: 1/10 ON_TOPIC (DfAM), 7/10 UNCLEAR (adjacent fields), 2/10 DRIFT"
+  }
+}

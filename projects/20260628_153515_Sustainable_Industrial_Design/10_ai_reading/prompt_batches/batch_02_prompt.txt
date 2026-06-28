@@ -1,0 +1,150 @@
+# AI Literature Reading — Batch 02
+
+## STRICT READING RULES
+
+You MUST follow these rules exactly. Violation of any rule invalidates the response.
+
+1. ONLY use the metadata, abstract, and full-text content PROVIDED below. Do NOT invent or infer any information not present in the supplied data.
+2. Do NOT fabricate DOIs, authors, journals, years, or any bibliographic data.
+3. If AI Reading Level = full_text: you MAY extract methods, sample size, results, conclusions, limitations.
+4. If AI Reading Level = abstract_only: you MUST ONLY summarize from the abstract. You MUST state "Abstract-only reading — full text not accessed" in every claim.
+5. If AI Reading Level = metadata_only: you MUST ONLY use this paper for trend statistics. It CANNOT be used as core evidence. Mark all claims as "metadata_only — not for evidence synthesis".
+6. EVERY claim MUST include a literature_id reference.
+7. EVERY claim MUST include a confidence score (0.0 to 1.0).
+8. If uncertain about ANY claim, set needs_manual_check = true.
+9. Output STRICT JSON ONLY. No markdown. No explanatory text. No code blocks. Just the raw JSON.
+
+## OUTPUT FORMAT
+
+```json
+{
+  "batch_id": "BATCH-02",
+  "reading_date": "2026-06-28",
+  "records": [
+    {
+      "literature_id": "LIT-02-NN",
+      "reading_level_used": "full_text | abstract_only | metadata_only",
+      "reading_level_note": "Explanation of what was actually accessible",
+      "summary_2_3_sentences": "Concise summary of the paper's contribution",
+      "methodology_extracted": "Methods identified (only if full_text or stated in abstract)",
+      "key_findings": ["Finding 1", "Finding 2"],
+      "limitations_identified": ["Limitation 1"] or [],
+      "relevance_to_sustainable_industrial_design": "How this paper contributes",
+      "evidence_claims": [
+        {
+          "claim": "Specific claim text",
+          "confidence": 0.0_to_1.0,
+          "source_location": "abstract | full_text_section | cannot_verify",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": false,
+      "manual_check_reason": "Only if true, explain why"
+    }
+  ]
+}
+```
+
+## RECORDS FOR BATCH 02
+
+[
+  {
+    "literature_id": "LIT-02-01",
+    "title": "Circular product design strategies in the apparel industry: toward the circular economy",
+    "authors": "Sanjida Parvin Rahee; Md. Rayhan Sarker",
+    "year": "2024",
+    "journal_venue": "Discover Sustainability",
+    "DOI": "10.1007/s43621-024-00654-z",
+    "abstract": "AbstractThe design stage of a product plays a critical role in determining its sustainability. Key product attributes—such as reliability, durability, reusability, repairability, design for remanufacturing, recyclability, and end-of-life considerations—are established during this stage, influencing the product’s overall environmental impact. Circular product design (CPD) is a design philosophy that fosters economic growth while reducing negative environmental impact across the product’s entire life cycle. This study aims to identify circular product design strategies (CPDS) for the apparel industry, a sector known for its significant carbon footprint. Twelve CPDS are identified in this study, categorized into five dimensions of circular economy (CE): narrowing, slowing, closing, reintegrating, and technology, using the fuzzy Delphi method (FDM) with inputs from a panel of twenty-three experts. Furthermore, causal interrelationships and a prioritized list of these strategies are determined using the fuzzy decision-making trial and evaluation laboratory (DEMATEL) technique. Of the twelve strategies, five are part of the causal group, while the remainder are in the effect group. The top three causal CPDS are Design standardization, Design with responsible materials, and Design for redesign and remanufacturing. Conversely, the CPDS under the ‘effect’ group with least impact includes Multifunctional product design, Artificial intelligence in design forecasting, and Computer-aided product design. This study offers valuable managerial insights for decision-makers and designers in the apparel industry, guiding the implementing of CE practices throughout the apparel supply chain.",
+    "keywords": "nan",
+    "full_text_acquisition_status": "full_text_downloaded",
+    "full_text_source": "openalex",
+    "ai_reading_level": "full_text",
+    "evidence_use_level": "core_evidence",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "https://link.springer.com/content/pdf/10.1007/s43621-024-00654-z.pdf",
+    "review_theme": "Design Evaluation and Assessment",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase; journal_weighted_context_OK:discover sustainability; pss_durability_signal"
+  },
+  {
+    "literature_id": "LIT-02-02",
+    "title": "Methodology of Eco-Design and Software Development for Sustainable Product Design",
+    "authors": "Víctor Camañes; Rafael Tobajas; Angel Fernandez",
+    "year": "2024",
+    "journal_venue": "Sustainability",
+    "DOI": "10.3390/su16072626",
+    "abstract": "In the face of the growing social recognition of environmental awareness and emerging regulations in countries where targets include the reduction of the CO2 footprint in the industrial sector, several companies are facing the challenge of introducing environmental impacts as new key design criteria. To successfully launch new products with optimized environmental impact, it is crucial to apply Life Cycle Assessment (LCA) during the design phase. However, the design process of any product is a process where materials, production processes, concepts, and various design factors are constantly changing, which requires an agile LCA calculation for its effective inclusion during the iterative design process. This paper presents an eco-design methodology, based on the adaptation of the LCA method to the changing design environment, through the adaptation of LCA stages to the design process, the customization of environmental databases to the product of the company, and the development of a software tool for its application during the earlier design phases. This methodology assists designers to save efforts during the calculation process, with different integration levels of environmental data, according to LCA phases established by ISO 14040 and ISO 14044. The effectiveness of this methodology will be shown with a real case study.",
+    "keywords": "nan",
+    "full_text_acquisition_status": "full_text_url_available",
+    "full_text_source": "openalex",
+    "ai_reading_level": "full_text",
+    "evidence_use_level": "core_evidence",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "https://www.mdpi.com/2071-1050/16/7/2626/pdf",
+    "review_theme": "Design Workflow and Practice",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase; journal_weighted_context_OK:sustainability"
+  },
+  {
+    "literature_id": "LIT-02-03",
+    "title": "EXAMINING THE ROLE AND FUTURE POTENTIAL OF DESIGN FOR DISASSEMBLY METHODS TO SUPPORT CIRCULAR PRODUCT DESIGN",
+    "authors": "Giovanni Formentini; Devarajan Ramanujan",
+    "year": "2023",
+    "journal_venue": "Proceedings of the Design Society",
+    "DOI": "10.1017/pds.2023.174",
+    "abstract": "AbstractDesign for disassembly (DfD) approaches are crucial in supporting the industrial circular economy transition. In literature, a great amount of DfD methodologies is available, however, it is still not clear how they can be used to improve product circularity. To address this gap, our work proposed a systematic literature review of DfD methodologies applied in the field of product design with the aim to provide an overview of the topic in the last decade (i.e., from 2012 to 2022) in terms of methods applicability (i.e., design phase), required parameters and integration capability with circularity assessment. As a result, the paper shows that DfD methods are mainly used in the later design phase to improve product sustainability performances, but a method that simultaneously considers DfD and CE is currently missing. Based on the obtained results, we outlined the requirements that a new DfX method would need to consider both DfD and CE simultaneously. Finally, we proposed a modified version of the butterfly diagram in which DfD parameters are linked to CE indicators to help visualize the connection between the two areas.",
+    "keywords": "nan",
+    "full_text_acquisition_status": "full_text_downloaded",
+    "full_text_source": "openalex",
+    "ai_reading_level": "full_text",
+    "evidence_use_level": "core_evidence",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2732527X23001748",
+    "review_theme": "Design Evaluation and Assessment",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase; design_journal_sustainability:proceedings of the design soci; pss_durability_signal"
+  },
+  {
+    "literature_id": "LIT-02-04",
+    "title": "A CIRCULAR PRODUCT DESIGN TOOLKIT: METHODOLOGICAL BACKGROUND, BASIC PRINCIPLES AND BUILDING BLOCKS",
+    "authors": "Tetiana Shevchenko; Francois Cluzel",
+    "year": "2023",
+    "journal_venue": "Proceedings of the Design Society",
+    "DOI": "10.1017/pds.2023.7",
+    "abstract": "AbstractCircular product design has been recognised in the academia as a foundational step for companies to make circular business models functional and viable. In this regards, it is vital to have a quick-and-easy practical toolkit providing diagnostics and specific guidelines on product design in terms of circularity performance. The present paper announces a Circular Product Design Toolkit (CPD Toolkit) under development now, which aims at enhancing the circularity potential of an existing product by redesign. The following objectives are addressed. First, a brief review of existing approaches in the field of product-level circularity metrics and also available circular product design tools to clarify their purpose and practical value is conducted. Second, the scientific approach to assess a product circularity performance, previously developed, as a methodological background of the CPD Toolkit is outlined. Third, the basic principles and building blocks of the CPD Toolkit are briefly set out with further discussion in terms of possible presentation of information block as actual product circularity dataset and guideline part dealing with specific instructions for a company on how to progress in the circularity of the product produced.",
+    "keywords": "nan",
+    "full_text_acquisition_status": "full_text_downloaded",
+    "full_text_source": "openalex",
+    "ai_reading_level": "full_text",
+    "evidence_use_level": "core_evidence",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2732527X2300007X",
+    "review_theme": "Design Workflow and Practice",
+    "relevance_level": "high",
+    "reason_for_inclusion": "title_core_phrase; design_journal_sustainability:proceedings of the design soci"
+  },
+  {
+    "literature_id": "LIT-02-05",
+    "title": "Avoid Service Design Trap by Guiding Product/Service System Design with Product-Service Dependency Knowledge Base",
+    "authors": "T. Sakao; A. Neramballi; J. Matschewsky",
+    "year": "2022",
+    "journal_venue": "Proceedings of the Design Society",
+    "DOI": "10.1017/pds.2022.198",
+    "abstract": "AbstractThis article aims to contribute to the knowledge on product/service system (PSS) design practice as follows. First, a new rationale for why PSS design in practice often does not exploit its full potential is given based on a theory on inseparability of services. Second, a representation of the dependencies between product design parameters (DPs) and service DPs in a form of potential-dependency knowledge base is proposed as a remedy. Third, reusability of the knowledge captured from product-service integration across sectorial borders is shown with PSS design at a complex product manufacturer.",
+    "keywords": "nan",
+    "full_text_acquisition_status": "full_text_downloaded",
+    "full_text_source": "openalex",
+    "ai_reading_level": "full_text",
+    "evidence_use_level": "core_evidence",
+    "full_text_local_path": "",
+    "OA_PDF_URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2732527X22001985",
+    "review_theme": "Design Workflow and Practice",
+    "relevance_level": "high",
+    "reason_for_inclusion": "combo_design_sustainability; design_journal_general:proceedings of the design soci; pss_durability_signal"
+  }
+]
+
+---
+
+REMINDER: Output STRICT JSON ONLY. No markdown fences. No explanatory text. Start with { and end with }.

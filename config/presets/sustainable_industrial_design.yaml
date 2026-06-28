@@ -1,0 +1,331 @@
+# Sustainable Industrial Design — Query & Relevance Configuration
+# v0.4.9 — Crossref-dominant reallocation after 100-record trial
+# Topic: 工业设计视角下的可持续设计
+
+preset_name: "Sustainable Industrial Design"
+preset_name_cn: "工业设计视角下的可持续设计"
+version: "0.4.9"
+
+# ==========================================================================
+# POSITIVE KEYWORD GROUPS (AND-structured)
+# Query logic: (Group A) AND (Group B OR Group C)
+# ==========================================================================
+keyword_groups:
+  A_industrial_product_design:
+    label: "工业设计 / 产品设计"
+    terms:
+      - "industrial design"
+      - "product design"
+      - "product development"
+      - "design engineering"
+      - "design research"
+      - "product redesign"
+      - "design process"
+
+  B_sustainable_design:
+    label: "可持续设计"
+    terms:
+      - "sustainable design"
+      - "sustainable product design"
+      - "design for sustainability"
+      - "eco-design"
+      - "ecodesign"
+      - "life cycle design"
+      - "lifecycle design"
+      - "life cycle assessment"
+      - "LCA"
+      - "design for environment"
+      - "green design"
+
+  C_circular_design:
+    label: "循环设计"
+    terms:
+      - "circular design"
+      - "circular product design"
+      - "circular economy"
+      - "design for circular economy"
+      - "product-service system"
+      - "PSS design"
+      - "design for disassembly"
+      - "design for repair"
+      - "repairability"
+      - "durability"
+      - "design for longevity"
+      - "material circularity"
+      - "design for remanufacturing"
+
+# ==========================================================================
+# EXCLUSION KEYWORDS (applied post-retrieval as strict filter)
+# ==========================================================================
+exclusion_keywords:
+  architecture_urban:
+    - "architecture"
+    - "urban planning"
+    - "urban design"
+    - "landscape"
+    - "building design"
+    - "construction"
+    - "city planning"
+    - "regional planning"
+    - "civil engineering"
+    - "environmental engineering"
+    - "green building"
+    - "smart city"
+    - "public space"
+    - "urban development"
+    - "housing"
+
+  medical_clinical:
+    - "food"
+    - "nutrition"
+    - "clinical"
+    - "patient"
+    - "medical"
+    - "healthcare"
+    - "disease"
+    - "dementia"
+    - "oxidative stress"
+    - "pharmaceutical"
+    - "drug"
+    - "hospital"
+    - "therapy"
+    - "surgery"
+    - "diagnosis"
+
+  energy_materials_pure:
+    - "lithium-ion battery"
+    - "battery chemistry"
+    - "battery electrode"
+    - "ammonia synthesis"
+    - "hydrogen fuel cell"
+    - "electrocatalysis"
+    - "photocatalysis"
+    - "water treatment"
+    - "wastewater"
+    - "agriculture"
+    - "crop"
+    - "soil"
+    - "concrete"
+    - "cement"
+    - "steel manufacturing"
+
+# ==========================================================================
+# DATABASE-SPECIFIC QUERY STRATEGIES
+# ==========================================================================
+query_strategies:
+  openalex:
+    sort: "relevance"  # NOT citation count
+    query_structure: "AND"  # (A) AND (B OR C)
+    max_results: 15
+    post_fetch_topic_filter: true
+    topic_filter_rules:
+      - "title must contain: design, product design, industrial design, eco-design, or circular product design"
+      - "OR abstract contains both (design/product) AND (sustainable/circular/lifecycle)"
+      - "OR journal is a design/engineering design source"
+      - "OR explicitly about DfS, PSS, DfD, repairability, durability"
+      - "Otherwise → manual_review_pool or excluded_pool"
+
+  crossref:
+    sort: "relevance"
+    query_structure: "OR"
+    max_results: 85
+    post_fetch_topic_filter: false
+    filter: "type:journal-article"
+
+  semantic_scholar:
+    sort: "relevance"
+    query_structure: "phrase"
+    max_results: 20
+    fallback_on_429: "skip_and_record"
+    post_fetch_topic_filter: true
+
+# ==========================================================================
+# SOURCE ALLOCATION (for 100-record trial)
+# ==========================================================================
+source_allocation:
+  crossref: 85
+  openalex: 15
+  semantic_scholar: 20  # optional — skip if 429
+  total_target: 120
+  note: "Crossref is primary source. OpenAlex supplementary only. S2 optional. NEVER backfill with sample data."
+
+# ==========================================================================
+# RELEVANCE SCORING RULES
+# ==========================================================================
+relevance_scoring:
+  high_relevance:
+    description: "Clearly about industrial/product design AND sustainability/circular"
+    conditions:
+      - rule: "title_contains_core_phrase"
+        description: "Title contains a core sustainable/circular design phrase"
+        patterns:
+          - "circular product design"
+          - "sustainable product design"
+          - "design for sustainability"
+          - "eco-design"
+          - "ecodesign"
+          - "life cycle design"
+          - "lifecycle design"
+          - "design for disassembly"
+          - "design for repair"
+          - "design for longevity"
+          - "product-service system"
+      - rule: "title_abstract_design_sustainability_combo"
+        description: "Title/abstract has both a design term AND a sustainability/circular term"
+        design_patterns:
+          - "product design"
+          - "industrial design"
+          - "design engineering"
+          - "design process"
+          - "design research"
+          - "design methodology"
+          - "product development"
+          - "product redesign"
+        sustainability_patterns:
+          - "sustainable"
+          - "sustainability"
+          - "circular"
+          - "eco-design"
+          - "ecodesign"
+          - "lifecycle"
+          - "life cycle"
+          - "product-service"
+          - "life cycle assessment"
+          - "LCA"
+      - rule: "design_journal_plus_sustainability"
+        description: "Journal is a design journal AND title/abstract mentions sustainability/circular/eco-design/lifecycle"
+        high_weight_journals:
+          - "design studies"
+          - "the design journal"
+          - "international journal of design"
+          - "journal of engineering design"
+          - "design and culture"
+          - "codesign"
+          - "co-design"
+          - "international journal of technology and design education"
+          - "journal of cleaner production"
+          - "sustainability"
+          - "resources conservation and recycling"
+          - "sustainable production and consumption"
+          - "research in engineering design"
+          - "archives of design research"
+          - "design issues"
+          - "design science"
+          - "design principles"
+          - "design management"
+          - "she ji"
+          - "proceedings of the design society"
+          - "journal of design research"
+          - "design research society"
+        note: "JCPro/Sustainability journals require co-occurring product/design/circular/eco-design context"
+
+  medium_relevance:
+    description: "Tangentially related — engineering design, manufacturing, materials for products"
+    conditions:
+      - rule: "abstract_design_broad"
+        description: "Abstract mentions product/design/sustainability but title not specific enough"
+      - rule: "adjacent_field_engineering"
+        description: "Engineering design, manufacturing design, product development, materials for product design"
+      - rule: "pss_durability_repair"
+        description: "Related to PSS, repairability, durability, design for disassembly without clear design context"
+
+  low_relevance_or_exclude:
+    description: "Off-topic or pure adjacent-field with no design context"
+    conditions:
+      - rule: "architecture_urban"
+        description: "Architecture, urban planning, landscape, building"
+      - rule: "medical_clinical"
+        description: "Medical, nutrition, disease, patient, clinical"
+      - rule: "pure_materials_chemistry"
+        description: "Pure materials chemistry, battery chemistry, catalysis"
+      - rule: "environmental_no_design"
+        description: "Environmental engineering, wastewater, agriculture without design context"
+      - rule: "sustainability_no_design"
+        description: "Sustainability literature without design/product/industrial design context"
+      - rule: "business_management_ce"
+        description: "Circular economy from pure business/management perspective, no product design"
+
+# ==========================================================================
+# DRIFT DETECTION RULES
+# ==========================================================================
+drift_detection:
+  categories:
+    architecture_urban:
+      keywords: ["architecture", "urban", "landscape", "building", "construction", "city", "regional planning", "civil engineering", "housing", "public space", "green building", "smart city"]
+      action: "flag_as_drift"
+
+    medical_clinical:
+      keywords: ["food", "nutrition", "clinical", "patient", "medical", "healthcare", "disease", "dementia", "therapy", "surgery", "diagnosis", "drug", "pharmaceutical", "hospital", "oxidative stress"]
+      action: "flag_as_drift"
+
+    pure_materials_energy:
+      keywords: ["lithium-ion", "battery", "electrode", "electrocatalysis", "photocatalysis", "ammonia synthesis", "hydrogen fuel", "concrete", "cement", "steel", "alloy"]
+      action: "flag_as_drift"
+
+    agriculture_water:
+      keywords: ["agriculture", "crop", "soil", "water treatment", "wastewater", "irrigation", "fertilizer"]
+      action: "flag_as_drift"
+
+    business_management_ce:
+      keywords: ["business model", "supply chain management", "firm performance", "corporate sustainability", "stakeholder", "green marketing", "consumer behaviour"]
+      action: "flag_unclear"
+
+    environmental_policy_no_design:
+      keywords: ["climate policy", "carbon tax", "energy policy", "environmental regulation", "environmental governance"]
+      action: "flag_unclear"
+
+# ==========================================================================
+# BORDERLINE CANDIDATE POOL RULES
+# ==========================================================================
+borderline_pool:
+  description: "Papers that are potentially relevant but lack strong design+sustainability signals"
+  inclusion_criteria:
+    - rule: "design_weak_sustainability"
+      description: "Related to product design / design engineering but sustainability signal is weak"
+    - rule: "circular_weak_design"
+      description: "Related to circular economy / lifecycle / materials but design context is weak"
+    - rule: "crossref_unclear"
+      description: "Crossref result classified as UNCLEAR but not clearly architecture/medical/nutrition/environmental"
+    - rule: "uncertain_discipline"
+      description: "Uncertain if industrial design, but not obviously architecture/urban/medical/nutrition/agriculture"
+  output_fields:
+    - "ID"
+    - "Title"
+    - "Year"
+    - "Journal / Venue"
+    - "DOI"
+    - "Source Database"
+    - "Reason for Borderline"
+    - "Potential Inclusion Section"
+    - "Needs Manual Check"
+
+# ==========================================================================
+# 100-RECORD TRIAL SUCCESS CRITERIA
+# ==========================================================================
+trial_success_criteria:
+  sample_data_count: 0
+  year_range: "2015-2026"
+  min_final_candidate_pool: 50
+  min_ai_reading_pool: 45  # or ≥50; if 45-49 need borderline ≥10
+  min_borderline_pool_if_ai_below_50: 10
+  min_high_plus_medium: 50
+  max_drift_rate: 0.15
+  required_ft_availability: "full_text_url_available + abstract_only sufficient for AI reading"
+  no_medical_nutrition_architecture_drift: true
+  decision_matrix:
+    PROCEED_TO_AI_READING:
+      - "sample_data_count = 0"
+      - "year range within 2015-2026"
+      - "final_candidate_pool ≥ 50"
+      - "ai_reading_pool ≥ 50 OR (ai_reading_pool ≥ 45 AND borderline_candidate_pool ≥ 10)"
+      - "high + medium ≥ 50"
+      - "drift_rate ≤ 15%"
+      - "medical/nutrition/architecture/urban drift significantly reduced"
+      - "full_text_url_available + abstract_only sufficient for AI reading"
+    ADJUST_QUERY_FIRST:
+      - "final_candidate_pool in 45-49 with significant borderline pool → suggest manual spot-check"
+      - "drift_rate > 15% → tighten exclusion keywords"
+    NOT_READY:
+      - "sample_data > 0"
+      - "year range errors"
+      - "severe API failures across all sources"

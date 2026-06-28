@@ -1,0 +1,105 @@
+{
+  "trial_topic": "工业设计视角下的可持续设计",
+  "trial_date": "2026-06-28T15:11:30",
+  "project_id": "20260628_150625_Sustainable_Industrial_Design",
+  "version": "0.4.8",
+  "preset_file": "F:\\BaiduNetdiskWorkspace\\08、项目开发\\文献综述工作流\\Design_Review_Workflow\\config\\presets\\sustainable_industrial_design.yaml",
+  "sample_data_count": 0,
+  "retrieval_summary": {
+    "crossref_returned": 60,
+    "openalex_fetched": 0,
+    "openalex_passed_topic_filter": 0,
+    "openalex_excluded_topic_filter": 0,
+    "semantic_scholar_returned": 0,
+    "api_failed_or_rate_limited": 0,
+    "total_before_dedup": 60,
+    "duplicates_removed": 1,
+    "strict_exclusions_applied": 3,
+    "final_after_all_filters": 56
+  },
+  "data_validity": {
+    "doi_valid": 56,
+    "doi_missing": 0,
+    "requested_year_range": "2015-2026",
+    "actual_year_range": "2015-2026",
+    "out_of_range_records": 0
+  },
+  "candidate_pools": {
+    "final_candidate_pool": 44,
+    "ai_reading_pool": 44,
+    "manual_review_pool": 12,
+    "excluded_pool": 3,
+    "relevance_high": 34,
+    "relevance_medium": 10,
+    "relevance_low": 12,
+    "relevance_exclude": 0,
+    "high_plus_medium": 44
+  },
+  "full_text_acquisition": {
+    "full_text_downloaded": 0,
+    "full_text_url_available": 42,
+    "abstract_only": 0,
+    "metadata_only": 14,
+    "inaccessible_full_text": 0
+  },
+  "direction_drift": {
+    "on_topic_total": 42,
+    "mixed_count": 1,
+    "drift_count": 0,
+    "unclear_count": 13,
+    "drift_rate": 0.0,
+    "crossref_precision": 0.7679,
+    "openalex_precision": 0.0
+  },
+  "source_performance": {
+    "crossref": {
+      "returned": 60,
+      "precision": 0.7679,
+      "drift_count": 0
+    },
+    "openalex": {
+      "fetched": 0,
+      "passed_topic_filter": 0,
+      "precision": 0.0,
+      "drift_count": 0
+    },
+    "semantic_scholar": {
+      "returned": 0,
+      "note": "API key may be required for reliable access"
+    }
+  },
+  "decision": "ADJUST_QUERY_FIRST",
+  "decision_reason": "Final pool (44) below 50 minimum but above 40",
+  "criteria_check": {
+    "sample_data_zero": {
+      "passed": true,
+      "value": 0,
+      "threshold": "= 0"
+    },
+    "year_range": {
+      "passed": true,
+      "value": "2015-2026",
+      "threshold": "2015-2026"
+    },
+    "final_pool_min": {
+      "passed": false,
+      "value": 44,
+      "threshold": "≥ 50"
+    },
+    "high_plus_medium_min": {
+      "passed": false,
+      "value": 44,
+      "threshold": "≥ 50"
+    },
+    "ai_reading_pool_min": {
+      "passed": true,
+      "value": 44,
+      "threshold": "≥ 30"
+    },
+    "max_drift_rate": {
+      "passed": true,
+      "value": 0.0,
+      "threshold": "≤ 0.2"
+    }
+  }
+}

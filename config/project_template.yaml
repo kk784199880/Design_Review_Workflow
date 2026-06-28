@@ -1,0 +1,83 @@
+# Project template configuration
+# Defines default values for new review projects
+
+project_defaults:
+  language: "English"
+  review_type: "Scoping Review"
+  time_range:
+    start: 2015
+    end: 2026
+  databases:
+    - "OpenAlex"
+    - "Crossref"
+    - "Semantic Scholar"
+    - "Unpaywall"
+  generate_cn_template: false
+  generate_en_template: true
+  ai_model: "claude"  # claude | deepseek | openai | local
+
+# Folder structure for new projects
+folder_structure:
+  - "00_project_config"
+  - "01_search_logs"
+  - "02_metadata_raw"
+  - "03_metadata_cleaned"
+  - "04_pdfs/open_access"
+  - "04_pdfs/manual_upload"
+  - "04_pdfs/unavailable"
+  - "05_reading_cards"
+  - "06_analysis"
+  - "07_writing"
+  - "08_exports"
+
+# Files generated on project init
+generated_files:
+  "00_project_config":
+    - "topic.yaml"
+    - "search_strategy.md"
+    - "inclusion_exclusion_criteria.md"
+  "01_search_logs":
+    - "search_log.xlsx"
+  "02_metadata_raw":
+    - "openalex_raw.json"
+    - "crossref_raw.json"
+    - "semantic_scholar_raw.json"
+  "03_metadata_cleaned":
+    - "all_literature_cleaned.xlsx"
+    - "duplicate_removed.xlsx"
+    - "screening_candidates.xlsx"
+  "05_reading_cards":
+    - "card_template.md"
+  "06_analysis":
+    - "literature_matrix.xlsx"
+    - "theme_clustering_template.xlsx"
+    - "method_distribution_template.xlsx"
+  "07_writing":
+    - "review_outline_en.md"
+    - "review_outline_cn.md"
+    - "introduction_template.md"
+    - "methodology_template.md"
+    - "research_gap_template.md"
+  "08_exports":
+    - "references.bib"
+    - "references.ris"
+    - "final_report_template.docx"
+
+# Metadata schema (standardized fields)
+metadata_schema:
+  fields:
+    - title
+    - authors
+    - year
+    - journal
+    - abstract
+    - keywords
+    - doi
+    - url
+    - source_database
+    - citation_count
+    - open_access_status
+    - pdf_url
+    - document_type
+    - language
+    - retrieved_at

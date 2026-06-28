@@ -1,0 +1,58 @@
+{
+  "trial_topic": "工业设计视角下的可持续设计",
+  "trial_date": "2026-06-28T15:42:45",
+  "project_id": "20260628_153515_Sustainable_Industrial_Design",
+  "version": "0.4.9",
+  "sample_data_count": 0,
+  "retrieval_summary": {
+    "crossref_returned": 85,
+    "openalex_returned": 15,
+    "openalex_passed": 3,
+    "openalex_manual": 0,
+    "openalex_excluded": 12,
+    "semantic_scholar_returned": 0,
+    "api_failed": 0,
+    "total_before_dedup": 88,
+    "duplicates_removed": 1,
+    "strict_exclusions": 0,
+    "final_after_filters": 87
+  },
+  "relevance": {
+    "high": 35,
+    "medium": 18,
+    "low": 32,
+    "exclude": 2,
+    "high_plus_medium": 53
+  },
+  "candidate_pools": {
+    "final_candidate_pool": 53,
+    "ai_reading_pool": 50,
+    "borderline_pool": 46,
+    "manual_review": 37
+  },
+  "direction_drift": {
+    "on_topic": 56,
+    "mixed": 11,
+    "drift": 2,
+    "unclear": 18,
+    "drift_rate": 0.023,
+    "by_category": {
+      "architecture_urban": 2,
+      "medical_nutrition": 0,
+      "business_management_ce": 0,
+      "pure_materials_engineering": 0
+    }
+  },
+  "source_precision": {
+    "crossref": 0.7738,
+    "openalex": 0.6667
+  },
+  "full_text": {
+    "downloaded": 0,
+    "url_available": 65,
+    "abstract_only": 0,
+    "metadata_only": 22
+  },
+  "decision": "PROCEED_TO_AI_READING",
+  "decision_reason": "All criteria met: pool=53/50, H+M=53/50, AI pool=50≥50, drift=2.3%≤15%"
+}

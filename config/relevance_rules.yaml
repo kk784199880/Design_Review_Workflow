@@ -1,0 +1,126 @@
+# Relevance scoring rules for design research literature review
+# Users can modify these rules to adjust scoring behavior
+
+scoring:
+  title_match:
+    weight: 3
+    terms:
+      - design education
+      - design teaching
+      - design pedagogy
+      - design learning
+      - design curriculum
+      - design studio
+      - design thinking
+      - design process
+      - design methodology
+      - design research
+      - AIGC
+      - generative design
+      - AI design
+      - prompt engineering design
+      - design didactic
+      - design instruction
+
+  title_secondary_match:
+    weight: 2
+    terms:
+      - education
+      - teaching
+      - learning
+      - pedagogy
+      - creativity
+      - innovation
+      - AI
+      - artificial intelligence
+      - generative
+      - co-creation
+      - co-design
+      - human-computer interaction
+      - UX design
+      - interaction design
+      - product design
+      - industrial design
+      - visual communication
+      - creative practice
+
+  abstract_match:
+    weight: 2
+    terms:
+      - design education
+      - design teaching
+      - design pedagogy
+      - design learning
+      - design curriculum
+      - design studio
+      - design methodology
+      - computational design
+      - generative design
+      - AI-assisted design
+      - design practice
+      - design research
+      - design thinking
+      - creativity
+      - human-AI collaboration
+
+  keyword_match:
+    weight: 2
+    terms:
+      - design education
+      - design pedagogy
+      - design teaching
+      - design learning
+      - generative AI
+      - AI in design
+      - design methodology
+      - design research
+      - human-AI collaboration
+      - creative AI
+      - design creativity
+      - design technology
+      - design innovation
+      - design cognition
+      - AI literacy
+
+  non_design_penalties:
+    - terms: [radiology, oncology, carcinoma, tumor, clinical, patient, pathology, surgery, dental, anatomy, diagnosis, therapeutic, pharmaceutical, drug, biomarker]
+      penalty: -5
+    - terms: [alloy, polymer, crystal, semiconductor, transistor, circuit, voltage, antenna, fabrication, metallurgy, corrosion]
+      penalty: -4
+    - terms: [agriculture, crop, livestock, fishery, soil, irrigation, fertilizer, harvest, aquaculture]
+      penalty: -3
+    - terms: [genome, gene expression, DNA, RNA, enzyme, protein, bacteria, virus, vaccine, epidemiology]
+      penalty: -3
+
+  document_type:
+    journal-article: 2
+    review: 3
+    proceedings-article: 0
+    book-chapter: 0
+    book: 1
+    dissertation: 1
+    book-review: -5
+    editorial: -5
+    letter: -4
+    news: -4
+    dataset: -2
+
+  year_bonus:
+    cutoff_year: 2022
+    bonus: 1
+    topic_keywords:
+      - AI
+      - AIGC
+      - generative
+      - LLM
+      - ChatGPT
+      - diffusion
+      - text-to-image
+      - language model
+      - deep learning
+      - machine learning
+
+  thresholds:
+    high: 6
+    medium: 3
+    low: 0

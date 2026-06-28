@@ -1,0 +1,343 @@
+# Classification rules for theme, method, and theory assignment
+# Users can modify categories, keywords, and weights
+
+themes:
+  - name: "AI-assisted Design Ideation"
+    keywords:
+      - AI tool
+      - AI-assisted
+      - AI-aided
+      - AI-powered
+      - AI-enhanced
+      - generative AI
+      - Midjourney
+      - Stable Diffusion
+      - DALL-E
+      - text-to-image
+      - image generation
+      - AI application
+      - AI platform
+      - AI integration
+      - prompt design
+    weight: high
+
+  - name: "Design Education and Pedagogy"
+    keywords:
+      - design education
+      - design pedagogy
+      - design curriculum
+      - design teaching
+      - design learning
+      - design studio
+      - design school
+      - instructional design
+      - course design
+      - design training
+      - design workshop
+      - design instruction
+    weight: high
+
+  - name: "Human-AI Co-creation"
+    keywords:
+      - human-AI
+      - co-creation
+      - co-design
+      - collaboration
+      - partnership
+      - augmentation
+      - human-centered
+      - human-in-the-loop
+      - assistive
+      - participatory
+      - human-computer
+    weight: medium
+
+  - name: "Design Creativity"
+    keywords:
+      - creativity
+      - creative
+      - ideation
+      - brainstorming
+      - divergent thinking
+      - creative process
+      - inspiration
+      - novelty
+      - originality
+      - innovation
+      - creative cognition
+    weight: medium
+
+  - name: "Text-to-Image Generation"
+    keywords:
+      - text-to-image
+      - image generation
+      - visual generation
+      - AI art
+      - generative image
+      - visual content
+      - DALL-E
+      - Midjourney
+      - Stable Diffusion
+      - AI painting
+      - AI drawing
+    weight: medium
+
+  - name: "Design Evaluation and Assessment"
+    keywords:
+      - evaluation
+      - assessment
+      - rubric
+      - grading
+      - student performance
+      - learning assessment
+      - design critique
+      - feedback
+      - quality assessment
+      - design review
+      - judging
+    weight: high
+
+  - name: "Ethics and Authorship"
+    keywords:
+      - ethics
+      - ethical
+      - integrity
+      - academic integrity
+      - plagiarism
+      - bias
+      - fairness
+      - responsible AI
+      - intellectual property
+      - copyright
+      - authorship
+      - academic dishonesty
+      - attribution
+    weight: high
+
+  - name: "Design Workflow and Practice"
+    keywords:
+      - design workflow
+      - design practice
+      - design method
+      - design approach
+      - iterative design
+      - design iteration
+      - prototyping
+      - concept development
+      - design process
+      - professional practice
+      - design tool
+    weight: medium
+
+methods:
+  - name: "Systematic / Scoping Review"
+    keywords:
+      - systematic review
+      - scoping review
+      - meta-analysis
+      - literature review
+      - PRISMA
+      - bibliometric
+      - scientometric
+      - mapping review
+      - state-of-the-art review
+
+  - name: "Survey / Questionnaire"
+    keywords:
+      - survey
+      - questionnaire
+      - Likert
+      - self-report
+      - respondents
+      - poll
+      - opinion survey
+      - cross-sectional
+
+  - name: "Qualitative (Interview / Focus Group)"
+    keywords:
+      - interview
+      - focus group
+      - semi-structured
+      - thematic analysis
+      - ethnography
+      - narrative
+      - discourse analysis
+      - phenomenology
+
+  - name: "Experimental / Quasi-experimental"
+    keywords:
+      - experiment
+      - experimental
+      - quasi-experimental
+      - randomized
+      - treatment group
+      - control group
+      - pre-test
+      - post-test
+      - intervention
+      - between-subjects
+      - within-subjects
+
+  - name: "Case Study"
+    keywords:
+      - case study
+      - single case
+      - multiple case
+      - case analysis
+      - classroom study
+      - program evaluation
+      - design case
+
+  - name: "Mixed Methods"
+    keywords:
+      - mixed methods
+      - mixed-method
+      - triangulation
+      - multi-method
+      - convergent design
+      - sequential design
+      - embedded design
+
+  - name: "Design-Based Research"
+    keywords:
+      - design-based research
+      - DBR
+      - design research
+      - design experiment
+      - educational design research
+      - iterative design
+      - design science
+
+  - name: "Content Analysis"
+    keywords:
+      - content analysis
+      - textual analysis
+      - document analysis
+      - coding scheme
+      - keyword analysis
+      - frequency analysis
+      - thematic coding
+
+  - name: "Theoretical / Conceptual"
+    keywords:
+      - theoretical
+      - conceptual
+      - framework
+      - model
+      - typology
+      - taxonomy
+      - proposition
+      - philosophical
+      - conceptual analysis
+      - theory development
+
+  - name: "Bibliometric Analysis"
+    keywords:
+      - bibliometric
+      - scientometric
+      - co-citation
+      - citation analysis
+      - research trends
+      - publication trends
+      - VOSviewer
+      - CiteSpace
+
+theories:
+  - name: "Constructivist Learning Theory"
+    keywords:
+      - constructivism
+      - constructivist
+      - social constructivism
+      - knowledge construction
+      - scaffolding
+      - zone of proximal development
+      - Vygotsky
+
+  - name: "Design Thinking / Design Cognition"
+    keywords:
+      - design thinking
+      - design cognition
+      - design reasoning
+      - designerly ways
+      - reflective practice
+      - design expertise
+      - design knowledge
+
+  - name: "Technology Acceptance Model (TAM)"
+    keywords:
+      - technology acceptance
+      - TAM
+      - UTAUT
+      - perceived usefulness
+      - perceived ease of use
+      - technology adoption
+      - acceptance model
+      - behavioral intention
+
+  - name: "Self-Determination Theory"
+    keywords:
+      - self-determination
+      - intrinsic motivation
+      - extrinsic motivation
+      - autonomy
+      - competence
+      - relatedness
+      - SDT
+
+  - name: "Cognitive Load Theory"
+    keywords:
+      - cognitive load
+      - cognitive processing
+      - working memory
+      - extraneous load
+      - germane load
+      - instructional efficiency
+
+  - name: "Experiential Learning Theory"
+    keywords:
+      - experiential learning
+      - Kolb
+      - learning cycle
+      - concrete experience
+      - reflective observation
+      - active experimentation
+      - learning by doing
+
+  - name: "Activity Theory"
+    keywords:
+      - activity theory
+      - activity system
+      - Engestrom
+      - cultural-historical
+      - mediated action
+      - contradictions
+
+  - name: "Communities of Practice"
+    keywords:
+      - communities of practice
+      - situated learning
+      - legitimate peripheral participation
+      - Wenger
+      - social learning
+      - professional community
+
+  - name: "Creativity Theory"
+    keywords:
+      - creativity theory
+      - creative process
+      - creative cognition
+      - divergent thinking
+      - creative ideation
+      - creative problem solving
+      - design creativity
+
+  - name: "Socio-technical Systems Theory"
+    keywords:
+      - socio-technical
+      - sociotechnical
+      - socio-material
+      - sociomaterial
+      - actor-network
+      - ANT
+      - affordance
+      - technology-in-practice

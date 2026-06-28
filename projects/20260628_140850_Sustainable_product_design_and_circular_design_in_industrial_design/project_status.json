@@ -1,0 +1,70 @@
+{
+  "version": "0.4.2",
+  "project_name": "20260628_140850_Sustainable_product_design_and_circular_design_in_industrial_design",
+  "created_at": "2026-06-28T06:08:50.423940+00:00",
+  "current_stage": "13_candidate_pools",
+  "stages": {
+    "01_project_created": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:08:50.503337+00:00"
+    },
+    "02_search_queries": {
+      "status": "pending",
+      "timestamp": null
+    },
+    "03_metadata_fetch": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.732722+00:00"
+    },
+    "04_deduplication": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.735364+00:00"
+    },
+    "05_oa_check": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.737360+00:00"
+    },
+    "06_verification": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.738863+00:00"
+    },
+    "07_relevance_scoring": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.741383+00:00"
+    },
+    "08_classification": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.744277+00:00"
+    },
+    "09_prisma": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.746786+00:00"
+    },
+    "10_visualization": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.749285+00:00"
+    },
+    "11_outputs": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.751463+00:00"
+    },
+    "12_quality_audit": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.753457+00:00"
+    },
+    "13_candidate_pools": {
+      "status": "complete",
+      "timestamp": "2026-06-28T06:09:14.756447+00:00"
+    },
+    "14_ai_reading_prompts": {
+      "status": "pending",
+      "timestamp": null
+    },
+    "15_ai_outputs_imported": {
+      "status": "pending",
+      "timestamp": null
+    }
+  },
+  "total_records": 0,
+  "updated_at": "2026-06-28T06:09:14.756447+00:00"
+}

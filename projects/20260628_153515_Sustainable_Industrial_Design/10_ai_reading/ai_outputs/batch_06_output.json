@@ -1,0 +1,202 @@
+{
+  "batch_id": "BATCH-06",
+  "pilot_version": "v0.5.2",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 5,
+  "papers_downgraded_to_abstract": 1,
+  "papers_weak_abstract_only": 0,
+  "papers_metadata_only": 3,
+  "url_access_result": "ALL_URLS_BLOCKED",
+  "url_access_note": "All OA PDF URLs could not be accessed due to network restrictions. Papers downgraded per abstract quality.",
+  "notes": "v0.5.2 batch processing. URLs blocked → all papers processed at abstract/weak/metadata level. No full-text claims.",
+  "records": [
+    {
+      "literature_id": "LIT-06-01",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Circular economy product-service system design: A systematic literature review'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Circular economy product-service system design: A systematic literature review'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Circular economy product-service system design: A systematic literature review' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-06-02",
+      "corrected_ai_reading_level": "metadata_only",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Sustainable product design through fire themes: A case study of concepts of the Japan Design Foundation'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Sustainable product design through fire themes: A case study of concepts of the Japan Design Foundat'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Sustainable product design through fire themes: A case study of concepts of the Japan Design Foundat' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-06-03",
+      "corrected_ai_reading_level": "abstract_only",
+      "reading_level_used": "abstract_only",
+      "reading_level_note": "URL access attempted — blocked (network restrictions). Abstract is 1620 chars — sufficient for abstract_only reading.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "adequate",
+      "summary_2_3_sentences": "Trends in the environment are leading to the emergence of more and more mechanisms that bring us closer to the circular economy. However, there are a number of risks that delay various industries from fulfilling their goals. The model offers an applicable framework for both scientific research and practical management of innovation processes, combining technological intelligence, regulatory compli",
+      "methodology_extracted": "Methods identified from abstract: Simulation, Analysis, Framework, Model, Using. Full methodology details not accessible (abstract-only reading).",
+      "key_findings": [
+        "In its entirety, CDIRMCE demonstrates how the integration of AI and circular design can systematically reduce uncertainty, improve product sustainability and support organizations in achieving circula"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — methods, sample size, and detailed results not fully accessible",
+        "URL blocked — full text cannot be accessed for verification"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevance: high. Theme: Design Creativity. Signals present: product/industrial design context; sustainability/circularity theme. Inclusion reason: title_core_phrase. ",
+      "evidence_claims": [
+        {
+          "claim": "Trends in the environment are leading to the emergence of more and more mechanisms that bring us closer to the circular economy.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "However, there are a number of risks that delay various industries from fulfilling their goals.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "A key factor in overcoming them is the introduction of circular design.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "In this paper, circular design is used as a key tool for reducing risk in the circular economy.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": false,
+      "manual_check_reason": ""
+    },
+    {
+      "literature_id": "LIT-06-04",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Designing with bio-based plastics: guidance for circular product development'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Designing with bio-based plastics: guidance for circular product development'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Designing with bio-based plastics: guidance for circular product development' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-06-05",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "full_text_url_available__downgraded_to_abstract",
+      "reading_level_note": "URL access attempted — blocked (network restrictions). Abstract is 1847 chars — sufficient for abstract_only reading.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "adequate",
+      "summary_2_3_sentences": "This research examines the integrative relationship between sustainable product design and generative artificial intelligence (AI), with particular emphasis on the “Triple- I” methodology as an innovative framework for combining sustainability principles with intelligent technologies. The study is grounded in the concept of sustainable design guided by the Triple Bottom Line approach and aligned w",
+      "methodology_extracted": "Methods identified from abstract: Framework, Model, Approach, Method, Methodology. Full methodology details not accessible (abstract-only reading).",
+      "key_findings": [
+        "The findings indicate that integrating generative AI can accelerate idea generation, expand the range of design alternatives, and support more sustainability-oriented decision-making."
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — methods, sample size, and detailed results not fully accessible",
+        "URL blocked — full text cannot be accessed for verification"
+      ],
+      "relevance_to_sustainable_industrial_design": "Relevance: high. Theme: Design Creativity. Signals present: product/industrial design context; sustainability/circularity theme. Inclusion reason: title_core_phrase. ",
+      "evidence_claims": [
+        {
+          "claim": "This research examines the integrative relationship between sustainable product design and generative artificial intelligence (AI), with particular emphasis on the “Triple- I” methodology as an innovative framework for combining sustainability princi",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "The study is grounded in the concept of sustainable design guided by the Triple Bottom Line approach and aligned with selected Sustainable Development Goals (SDGs), aiming to explore how generative AI can contribute to environmentally, socially, and ",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "The research problem stems from the observation that, despite the significant potential of generative AI to enhance innovation, its integration with sustainable design remains methodologically underdeveloped.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.45,
+          "source_location": "abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Challenges arise from its varied impacts on individuals and organizations, as well as the absence of structured guidelines that support the simultaneous development of innovative and sustainable products.",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Some claims require manual verification — details not confirmable from abstract alone."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+# AI Literature Reading — Repair Batch 05 (v0.5.3)
+
+## CRITICAL: REPAIRED RECORDS
+
+These records were repaired in v0.5.3 — abstracts recovered from legal API sources.
+All are abstract_only reading level. No full text available.
+
+## STRICT READING RULES
+1. ONLY use the metadata and abstract PROVIDED below.
+2. Do NOT fabricate any information.
+3. All papers are abstract_only — mark every claim as 'Abstract-only reading.'
+4. EVERY claim MUST include: literature_id, evidence_level, confidence, needs_manual_check.
+5. Output STRICT JSON ONLY. No markdown. No code fences.
+
+## RECORDS
+
+[
+  {
+    "literature_id": "REPAIR-05-01",
+    "title": "A framework for total quality product in life cycle assessment (TQLCA)",
+    "authors": "Dominika Siwiec; Andrzej Pacana",
+    "year": "2025",
+    "journal_venue": "Research in Engineering Design",
+    "DOI": "10.1007/s00163-025-00457-x",
+    "abstract": "Modern societies that determine the market require sustainable product development. This is possible, among others, by introducing LCSA (life cycle-based sustainability assessment) methods, which concern the environmental, cost, and social aspects. It turns out that although achieving the quality of products required by customers is still key, limiting yourself to taking care of quality alone is becoming insufficient. In these activities, there is a lack of a method for assessing the quality of a product throughout its life cycle. The proposed method would allow the final customer at all stages of product development based on the life cycle structure. Therefore, the aim of the research is to develop a method for assessing the quality of a product in the phases of its life cycle (Total Quality Product in Life Cycle Assessment, TQLCA), which will function within the framework of LCSA methods. The life cycle stages used in the TQLCA methodically correspond to the life cycle assessment (LCA) in the “from cradle to grave” approach. The framework of the proposed method was developed in eight main stages, based on iterative design thinking (DT) and life cycle assessment methods. The TQLCA framework supports product development by evaluating design alternatives throughout their life cycle. It can also be adapted for specific industries, product groups, or individual products.",
+    "corrected_ai_reading_level": "recovered_abstract_only",
+    "reading_level_instruction": "Abstract recovered from legal API source. Use abstract_only reading. No full text available. Mark all claims with 'Abstract-only reading.'",
+    "corrected_evidence_use_level": "trend_only",
+    "has_local_pdf": false,
+    "has_extracted_full_text": false,
+    "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s00163-025-00457-x.pdf",
+    "repair_status": "abstract_recovered",
+    "recovery_source": "openalex_inverted_index"
+  },
+  {
+    "literature_id": "REPAIR-05-02",
+    "title": "The significance of product design in the circular economy: A sustainable approach to the design of data centre equipment as demonstrated via the CEDaCI design case study",
+    "authors": "Kristina Kerwin; Deborah Andrews; Beth Whitehead; Naeem Adibi; Silvio Lavandeira",
+    "year": "2022",
+    "journal_venue": "Materials Today: Proceedings",
+    "DOI": "10.1016/j.matpr.2022.04.105",
+    "abstract": "Society depends on fast, uninterrupted 24/7 data transfer in almost every aspect of our lives. Data centres (DC) across the globe process billions of gigabytes of data every day. There are currently about 7 million data centres globally and the sector is expected to grow fivefold by 2030, inevitably increasing already high demand for millions of tonnes of resources, including critical raw materials (CRM). The infrastructure for recycling sectoral waste is lacking, wasting millions of tonnes of materials. Many virgin materials are located in conflict zones, which jeopardises the supply chain that the sector heavily relies on, consequently posing a danger of severe material shortages in the future. Present design thinking does not balance optimisation of the performance and operational energy requirements and designing for circularity. To date, server design has mainly been focused on energy efficiency. However, a Circular Economy (CE) entails consideration of a complete life cycle of the product, including embodied impacts. Because sectoral data processing and energy requirements continue to grow, sustainable design and innovation in line with the 2020 EU Circular Economy Action Plan are crucial in promoting best practices and managing the sector’s energy demand in the future. This paper describes a proposed sustainable server design developed as part of the CEDaCI (a Circular Economy for the Data Centre Industry) project and based on the design requirements outlined by the EU Circular Economy Action Plan 2020 together with other directives. It presents recommendations for good practice methods, futureproofing data centre equipment design for a Circular Economy and building a critical foundation for sustainable hardware design that can be developed in the future.",
+    "corrected_ai_reading_level": "recovered_abstract_only",
+    "reading_level_instruction": "Abstract recovered from legal API source. Use abstract_only reading. No full text available. Mark all claims with 'Abstract-only reading.'",
+    "corrected_evidence_use_level": "trend_only",
+    "has_local_pdf": false,
+    "has_extracted_full_text": false,
+    "oa_pdf_url": "https://api.elsevier.com/content/article/PII:S2214785322022507?httpAccept=text/xml",
+    "repair_status": "abstract_recovered",
+    "recovery_source": "openalex_inverted_index"
+  },
+  {
+    "literature_id": "REPAIR-05-03",
+    "title": "Spimes and speculative design: Sustainable product futures today",
+    "authors": "Michael Stead",
+    "year": "2017",
+    "journal_venue": "Strategic Design Research Journal",
+    "DOI": "10.4013/sdrj.2017.101.02",
+    "abstract": "This paper unpacks Sterling’s concept of spimes and outlines how it can be developed as a lens through which to speculate and reflect upon the future of more preferable and sustainable technological products. The term spimes denotes a class of near future, sustainable, manufactured objects, and unlike the disposable products, which permeate our society today, a spime would be designed so that it can be managed sustainably throughout its entire lifecycle. This would have the goal of making the implicit consequences of product obsolescence and unsustainable disposal explicit to potential users. With the current rhetoric associated with the so-called Internet of Things promoting existing production and consumption models, the time is right to explore Sterling’s concept in greater depth. In doing so, this paper examines the meaning of the term spimes, distinguishes the concept from today’s Internet-connected products and posits design criteria for potential near future spime objects. The paper concludes with an initial evaluation of a speculative design fiction created by the author – the Toaster for Life – which seeks to embody several of the spime design criteria in order to facilitate audiences in considering the unsustainable people-product relationships which define present day behaviour, and also aid the author in reflecting upon the design fiction process itself.Keywords: spimes, sustainable product design, internet of things, speculative design, design fiction.",
+    "corrected_ai_reading_level": "recovered_abstract_only",
+    "reading_level_instruction": "Abstract recovered from legal API source. Use abstract_only reading. No full text available. Mark all claims with 'Abstract-only reading.'",
+    "corrected_evidence_use_level": "trend_only",
+    "has_local_pdf": false,
+    "has_extracted_full_text": false,
+    "oa_pdf_url": "http://revistas.unisinos.br/index.php/sdrj/article/view/sdrj.2017.101.02/5860",
+    "repair_status": "abstract_recovered",
+    "recovery_source": "openalex_inverted_index"
+  },
+  {
+    "literature_id": "REPAIR-05-04",
+    "title": "\"The technological innovation and Sustainable product manufacturing &amp; design\"",
+    "authors": "Iman Hashem",
+    "year": "2015",
+    "journal_venue": "International Design Journal",
+    "DOI": "10.21608/idj.2015.92612",
+    "abstract": "Creativity is a process that aims to develop an old idea or create a new idea that results in distinct, unfamiliar production that can be applied, used and utilized, and the motivation for creativity is demand for it, and creativity is achieved only by exploiting the resources available in the environment and rationalizing this exploitation to serve technological innovation, which has become a requirement An important and prerequisite for keeping pace with the scientific and technological changes that the world is witnessing today in light of the knowledge-based economy through the activation of the research and development activity, which is the main driver of technological innovation. Technological innovation is the process of creating new products or services, developing old products and introducing technological changes, and creativity is measured by its effects on the environment. As the voices that called for reducing the environmental impacts resulting from different human activities, reducing waste and environmental pollutants, and optimizing the use of natural resources for the purpose of preserving them for future generations, came from here, many terms and concepts began to emerge, including sustainable development, sustainable design, sustainable industrialization, and sustainable product, which are terms that are intended to preserve the environment And its various resources. Therefore, the research problem is summarized in the question about the relationship between technological innovation and the design and manufacture of sustainable product. The research aimed to arrive at the form of the relationship between technological innovation and the design and manufacture of sustainable product. To achieve this goal, the research used the analytical approach through a presentation of the concepts of technological innovation and types and types and classification of technological innovation, sustainable development, sustainable design, sustainable product, technological innovation that helps in sustainable development, in addition to designing and manufacturing a sustainable product. By analyzing this information, a relationship can be found that can link technological innovation with sustainable product design and manufacture. The most important findings of the research results is that technological innovation has a major role in obtaining a sustainable product, and one of the most important recommendations of the research is attention to stimulating and applying technological innovation within different companies and institutions by supporting and activating the research and development activity in it.",
+    "corrected_ai_reading_level": "recovered_abstract_only",
+    "reading_level_instruction": "Abstract recovered from legal API source. Use abstract_only reading. No full text available. Mark all claims with 'Abstract-only reading.'",
+    "corrected_evidence_use_level": "trend_only",
+    "has_local_pdf": false,
+    "has_extracted_full_text": false,
+    "oa_pdf_url": "https://idj.journals.ekb.eg/article_92612_45f0140f09d2d5ba48e3713849e382c8.pdf",
+    "repair_status": "abstract_recovered",
+    "recovery_source": "openalex_inverted_index"
+  },
+  {
+    "literature_id": "REPAIR-05-05",
+    "title": "Development Strategy of Cultural and Creative Product Design for Generation Z Consumers Based on the Design Participatory Design Philosophy",
+    "authors": "nan",
+    "year": "2024",
+    "journal_venue": "Tourism Management and Technology Economy",
+    "DOI": "10.23977/tmte.2024.070101",
+    "abstract": "To enrich the cultural and tourism industry, promoting in-depth innovation and integration of culture and tourism has led to the developing of a series of cultural and creative tourism products with cultural connotations and visual impact. These products aim to attract more consumers to engage in interactive experiences by closely integrating the tourism, cultural and creative industries. Cultural and creative industries produce cultural and tourism integration products. These products' design and development strategy should focus on consumer participatory design. This approach has gained attention in the industry. The market is mainly composed of Generation Z, who are young consumers. Many traditional cultural brands have started considering this generation's consumption needs and behavioral characteristics. They have adjusted their product design, development, and marketing strategies to meet these needs. The cultural and creative product output has also adapted to the market changes and met consumers' needs through continuous innovation. Therefore, when faced with changing aesthetic requirements, the design of cultural and creative products should emphasize their cultural connotation and heritage and focus on product quality and consumers' emotional experience.",
+    "corrected_ai_reading_level": "recovered_abstract_only",
+    "reading_level_instruction": "Abstract recovered from legal API source. Use abstract_only reading. No full text available. Mark all claims with 'Abstract-only reading.'",
+    "corrected_evidence_use_level": "trend_only",
+    "has_local_pdf": false,
+    "has_extracted_full_text": false,
+    "oa_pdf_url": "https://www.clausiuspress.com/assets/default/article/2024/01/20/article_1705736760.pdf",
+    "repair_status": "abstract_recovered",
+    "recovery_source": "openalex_inverted_index"
+  }
+]
+
+---
+REMINDER: Output STRICT JSON ONLY.

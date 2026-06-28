@@ -1,0 +1,29 @@
+# Design Review Workflow - Dependencies
+# Core
+pyyaml>=6.0
+requests>=2.28.0
+pandas>=1.5.0
+openpyxl>=3.0.0
+matplotlib>=3.7.0
+
+# Logging & utilities
+colorlog>=6.7.0
+tqdm>=4.64.0
+python-dotenv>=1.0.0
+
+# Data processing
+thefuzz>=0.20.0
+python-Levenshtein>=0.21.0
+
+# Academic data (optional API wrappers)
+habanero>=1.2.0
+pyalex>=0.13.0
+
+# Document processing
+python-docx>=0.8.11
+
+# Markdown
+markdown>=3.4.0
+
+# Web UI
+streamlit>=1.36.0

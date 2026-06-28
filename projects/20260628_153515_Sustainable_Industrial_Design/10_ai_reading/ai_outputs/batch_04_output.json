@@ -1,0 +1,156 @@
+{
+  "batch_id": "BATCH-04",
+  "pilot_version": "v0.5.2",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 5,
+  "papers_downgraded_to_abstract": 0,
+  "papers_weak_abstract_only": 0,
+  "papers_metadata_only": 5,
+  "url_access_result": "ALL_URLS_BLOCKED",
+  "url_access_note": "All OA PDF URLs could not be accessed due to network restrictions. Papers downgraded per abstract quality.",
+  "notes": "v0.5.2 batch processing. URLs blocked → all papers processed at abstract/weak/metadata level. No full-text claims.",
+  "records": [
+    {
+      "literature_id": "LIT-04-01",
+      "corrected_ai_reading_level": "metadata_only",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Low-carbon product design for product life cycle'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Low-carbon product design for product life cycle'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Low-carbon product design for product life cycle' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-04-02",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Product-Service System (PSS) design: Using Design Thinking and Business Analytics to improve PSS Design'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Product-Service System (PSS) design: Using Design Thinking and Business Analytics to improve PSS Des'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Product-Service System (PSS) design: Using Design Thinking and Business Analytics to improve PSS Des' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-04-03",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Product Design and Consumer Behaviour in a Circular Economy'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Product Design and Consumer Behaviour in a Circular Economy'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Product Design and Consumer Behaviour in a Circular Economy' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-04-04",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Collaborative Circular Design. Incorporating Life Cycle Thinking into an Interdisciplinary Design Process'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Collaborative Circular Design. Incorporating Life Cycle Thinking into an Interdisciplinary Design Pr'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Collaborative Circular Design. Incorporating Life Cycle Thinking into an Interdisciplinary Design Pr' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-04-05",
+      "corrected_ai_reading_level": "metadata_only",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Design for environmentally sustainable furniture systems – the knowledge and know-how of furniture life cycle design and furniture sustainable product-service system design'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Design for environmentally sustainable furniture systems – the knowledge and know-how of furniture l'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Design for environmentally sustainable furniture systems – the knowledge and know-how of furniture l' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    }
+  ]
+}

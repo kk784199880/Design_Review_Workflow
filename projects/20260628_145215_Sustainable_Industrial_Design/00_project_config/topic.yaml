@@ -1,0 +1,31 @@
+ai_model: claude
+created_at: '2026-06-28T14:52:15.400356'
+databases:
+- OpenAlex
+- Crossref
+- Semantic Scholar
+enable_full_text_acquisition: true
+exclusion_criteria: []
+full_text_strategy:
+  allow_paywall_bypass: false
+  auto_downgrade_non_oa: true
+  download_oa: true
+  mode: auto_downgrade
+generate_cn_template: true
+generate_en_template: true
+inclusion_criteria: []
+language: Bilingual
+preset_exclude_keywords: architecture, urban planning, urban design, landscape, building,
+  construction, city, regional planning, civil engineering, environmental engineering,
+  green building, smart city
+preset_keywords: sustainable product design, industrial design, product design, eco-design,
+  ecodesign, design for sustainability, circular product design, lifecycle design,
+  life cycle assessment, product-service system, repairability, durability, material
+  circularity, sustainable materials, design for disassembly, design for longevity
+project_name: Sustainable Industrial Design
+review_type: Scoping Review
+time_range:
+  end: 2026
+  start: 2015
+topic: Sustainable Industrial Design
+topic_preset: 工业设计视角下的可持续设计

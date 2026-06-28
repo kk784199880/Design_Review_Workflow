@@ -1,0 +1,260 @@
+{
+  "batch_id": "REPAIR-BATCH-01",
+  "repair_version": "v0.5.4",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 0,
+  "papers_with_abstract_only": 5,
+  "papers_metadata_only": 0,
+  "url_access_result": "NOT_ATTEMPTED",
+  "url_access_note": "All records use recovered abstracts from OpenAlex API. No URL access attempted for this repair batch.",
+  "evidence_source_version": "v0.5.4_repaired",
+  "notes": "Repair batch 01: 5 records with abstracts recovered via OpenAlex API (v0.5.3). All readings are abstract_only. No full text available.",
+  "records": [
+    {
+      "literature_id": "REPAIR-01-01",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (890 chars). No full text available. Reading based solely on recovered abstract.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper maps the evolution of Design for Sustainability (DfS) from product-centric approaches to system-level innovations. It proposes an evolutionary framework categorizing DfS approaches under four innovation levels: Product, Product-Service System, Spatio-Social, and Socio-Technical System. The framework shows how DfS has expanded from technical product focus to large-scale socio-technical system changes.",
+      "methodology_extracted": "Quasi-chronological literature review of DfS approaches; categorization into four innovation levels; framework development mapping DfS approaches onto the evolutionary framework.",
+      "key_findings": [
+        "DfS has progressively expanded from a technical and product-centric focus towards large scale system level changes",
+        "Sustainability is increasingly understood as a socio-technical challenge in design",
+        "Different DfS approaches contribute to particular sustainability aspects with linkages, overlaps and complementarities between them",
+        "Four innovation levels identified: Product, Product-Service System, Spatio-Social, and Socio-Technical System"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — full theoretical framework details not verifiable",
+        "Quasi-chronological review may omit non-English or non-mainstream DfS approaches",
+        "Framework validation methods not described in abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Foundational paper for the review's theoretical framework. Maps the entire DfS field evolution and provides a systematic categorization of design approaches relevant to sustainable industrial design. Directly supports the 'design for sustainability' and 'design evolution' keyword clusters.",
+      "evidence_claims": [
+        {
+          "claim": "DfS has expanded from product-centric focus to system-level socio-technical changes",
+          "evidence_level": "abstract_only",
+          "confidence": 0.65,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Four innovation levels (Product, PSS, Spatio-Social, Socio-Technical System) categorize DfS approaches",
+          "evidence_level": "abstract_only",
+          "confidence": 0.6,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Different DfS approaches have linkages, overlaps and complementarities between them",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Framework details, specific approach categorization, and validation cannot be verified from recovered abstract alone. Recovery via OpenAlex inverted index may have formatting artifacts."
+    },
+    {
+      "literature_id": "REPAIR-01-02",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (987 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This article proposes a conceptual framework for circular product design based on four multiple loops strategies: design to slow loops, close loops, bio-inspired loops, and bio-based loops. It reviews recent literature on life cycle design strategies and the circular economy conceptual model, analyzing product design cases illustrating each strategy. The article argues that life cycle design phase approaches can provide practical guiding strategies for sustainable design solutions within the UN sustainable development goals.",
+      "methodology_extracted": "Literature review of life cycle design strategies and circular economy models; conceptual framework development; analysis of product design cases illustrating each of the four proposed loop strategies.",
+      "key_findings": [
+        "Four multiple loops strategies proposed: slow loops, close loops, bio-inspired loops, bio-based loops",
+        "Life cycle design phases can provide practical guiding strategies during the design process",
+        "Circular product design approaches can promote sustainable design solutions aligned with UN SDGs"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — case study details and framework validation not verifiable",
+        "Number and selection criteria of analyzed product design cases unknown",
+        "Practical implementation guidance not assessable from abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Directly contributes a circular product design framework relevant to 'Design for circularity' and 'life cycle design' clusters. The multiple loops approach provides a conceptual structure for synthesizing circular design strategies.",
+      "evidence_claims": [
+        {
+          "claim": "Four multiple loops strategies (slow, close, bio-inspired, bio-based) form a circular product design framework",
+          "evidence_level": "abstract_only",
+          "confidence": 0.6,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Life cycle design phase approaches provide practical guiding strategies for circular design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Circular product design approaches promote solutions aligned with UN sustainable development goals",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Case study validation and specific practical strategies not detailed in recovered abstract. OpenAlex inverted index recovery may have minor formatting issues."
+    },
+    {
+      "literature_id": "REPAIR-01-03",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1186 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper proposes a feature-based carbon footprint element model to estimate carbon footprint at each stage of the product life cycle. A five-layer weighted directed graph represents alternative life cycle paths, and the low-carbon design process searches for the design solution with the lowest carbon footprint by mapping design solution space to life cycle decision space. The methodology is demonstrated through a cold heading machine case study.",
+      "methodology_extracted": "Feature-based carbon footprint element model for life cycle stage estimation; five-layer weighted directed graph for life cycle decision space representation; search algorithm mapping design solution space to life cycle decision space; case study: cold heading machine.",
+      "key_findings": [
+        "Product design stage has profound impact on product carbon footprint in its life cycle",
+        "Alternative design solutions at each life cycle stage provide extra design space for low-carbon optimization",
+        "Five-layer weighted directed graph effectively represents alternative life cycle paths",
+        "Cold heading machine case study demonstrates the low-carbon design methodology"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — algorithm details and quantitative results not verifiable",
+        "Single case study (cold heading machine) limits generalizability",
+        "Validation against other low-carbon design methods not described in abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Contributes a quantitative methodology for low-carbon product design relevant to 'carbon footprint' and 'product design optimization' clusters. The graph-based approach provides a potentially transferable method for other product types.",
+      "evidence_claims": [
+        {
+          "claim": "A feature-based carbon footprint element model can estimate carbon footprint at each product life cycle stage",
+          "evidence_level": "abstract_only",
+          "confidence": 0.6,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Five-layer weighted directed graph can represent alternative life cycle paths for low-carbon design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Alternative design solutions at each life cycle stage provide opportunities for low-carbon optimization",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Algorithm specifics and quantitative carbon reduction results need verification from full text. Case study generalizability unknown."
+    },
+    {
+      "literature_id": "REPAIR-01-04",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1612 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper proposes a methodology integrating Design Thinking (DT) and Business Analytics (BA) in Product-Service System (PSS) design to build profitable and lasting PSS. DT provides a human-centered approach for understanding customer needs and emotional requirements, while BA enables data-driven optimization using sensor data, logs, and ICT advances. The model addresses a gap in PSS design literature and adds a third value layer beyond product and service.",
+      "methodology_extracted": "Integration of Design Thinking (human-centered problem solving) with Business Analytics (data aggregation and analysis); PSS design model development; leveraging sensor data, logs, and ICT for consumer behavior analysis and market sensing.",
+      "key_findings": [
+        "Integration of Design Thinking and Business Analytics creates a comprehensive PSS design methodology",
+        "Data analysis enables companies to evaluate consumer behavior and sense market changes quickly",
+        "Data can serve as a third value layer beyond product and service layers in PSS",
+        "The proposed model addresses a gap in the literature on PSS design"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — model validation and case study results not verifiable",
+        "Implementation details of BA-DT integration not available from abstract",
+        "Generalizability across industries unknown"
+      ],
+      "relevance_to_sustainable_industrial_design": "Contributes to 'PSS design' and 'design methodology' clusters. The DT-BA integration framework provides a systematic approach for sustainable PSS development relevant to industrial design practice.",
+      "evidence_claims": [
+        {
+          "claim": "Design Thinking and Business Analytics integration creates a comprehensive PSS design methodology",
+          "evidence_level": "abstract_only",
+          "confidence": 0.6,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Data can serve as a third value layer beyond product and service in PSS design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "The proposed model addresses a gap in PSS design literature",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Model validation, case study evidence, and practical implementation guidance not verifiable from recovered abstract."
+    },
+    {
+      "literature_id": "REPAIR-01-05",
+      "corrected_ai_reading_level": "recovered_abstract_only",
+      "reading_level_used": "recovered_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index (1271 chars). No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index",
+      "recovery_confidence": 0.8,
+      "summary_2_3_sentences": "This paper presents research from the EU Horizon 2020 Trash 2 Cash project, developing collaborative Life Cycle Thinking (LCT) tools to integrate multiple expert perspectives in the fashion/textile design process. Material scientists, industry stakeholders, consumer behaviour researchers, and LCA researchers were positioned into an iterative design process tested through consortium workshops over 21 months. Key findings demonstrate the value of interdisciplinary LCT methods and identify barriers and opportunities for circular material developments.",
+      "methodology_extracted": "EU Horizon 2020 Trash 2 Cash project; collaborative LCT tool development; integration of material scientists, industry stakeholders, consumer behaviour and LCA researchers into iterative design process; consortium workshops over 21-month period.",
+      "key_findings": [
+        "Interdisciplinary LCT methods proved valuable for circular material development in fashion/textiles",
+        "Collaborative design tools promoted social exchange and community building within and beyond the project",
+        "Barriers and opportunities for future circular material developments were identified",
+        "The work provides a basis for bringing circularity theory into networked industry practice"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — specific LCT tool designs and workshop outcomes not detailed",
+        "Single project context (Trash 2 Cash) — transferability to other industries unknown",
+        "Quantitative sustainability outcomes not reported in abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Directly relevant to 'collaborative design' and 'circular material' clusters. Provides evidence on interdisciplinary approaches to circular design in practice, supported by an EU-funded project.",
+      "evidence_claims": [
+        {
+          "claim": "Collaborative Life Cycle Thinking tools can integrate multiple expert perspectives in circular design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.6,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Interdisciplinary LCT methods promote social exchange and community building in circular design projects",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Barriers exist for future circular material developments alongside opportunities identified through collaborative design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Specific tool features, workshop methodology details, and quantitative outcomes not available from abstract."
+    }
+  ]
+}

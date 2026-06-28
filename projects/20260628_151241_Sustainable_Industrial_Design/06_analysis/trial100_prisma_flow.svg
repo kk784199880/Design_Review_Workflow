@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13px; }
+    .title { font-size: 16px; font-weight: bold; fill: #000; }
+    .phase { font-size: 14px; font-weight: bold; fill: #333; }
+    .count { font-size: 12px; fill: #555; }
+    .box { fill: #fff; stroke: #000; stroke-width: 2; }
+    .side { fill: #f5f5f5; stroke: #666; stroke-width: 1.5; }
+    .arrow { stroke: #333; stroke-width: 1.5; fill: none; marker-end: url(#arrowhead); }
+    .exclude { fill: #eee; stroke: #999; stroke-width: 1; stroke-dasharray: 4 3; }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- Phase 1: Identification -->
+  <rect x="50" y="20" width="700" height="180" class="box" rx="4"/>
+  <text x="370" y="45" text-anchor="middle" class="phase">Identification</text>
+
+  <rect x="80" y="60" width="200" height="40" class="side" rx="2"/>
+  <text x="180" y="84" text-anchor="middle">OpenAlex (n=10)</text>
+
+  <rect x="300" y="60" width="200" height="40" class="side" rx="2"/>
+  <text x="400" y="84" text-anchor="middle">Crossref (n=59)</text>
+
+  <rect x="520" y="60" width="200" height="40" class="side" rx="2"/>
+  <text x="620" y="84" text-anchor="middle">Semantic Scholar (n=0)</text>
+
+  <text x="400" y="140" text-anchor="middle">Total records identified: n=69</text>
+  <text x="400" y="160" text-anchor="middle" class="count">(including n=0 from other sources)</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="400" y1="200" x2="400" y2="230" class="arrow"/>
+
+  <!-- Phase 2: Screening -->
+  <rect x="50" y="230" width="700" height="260" class="box" rx="4"/>
+  <text x="370" y="255" text-anchor="middle" class="phase">Screening</text>
+
+  <text x="80" y="278">Records before dedup: 70</text>
+
+  <rect x="540" y="260" width="190" height="35" class="exclude" rx="2"/>
+  <text x="635" y="282" text-anchor="middle" class="count">Duplicates removed</text>
+  <text x="635" y="293" text-anchor="middle" class="count">n=1</text>
+
+  <text x="80" y="310">Records screened: 69</text>
+
+  <rect x="80" y="325" width="150" height="40" class="side" rx="2"/>
+  <text x="155" y="345" text-anchor="middle">High: 35</text>
+  <text x="155" y="358" text-anchor="middle" class="count">include candidate</text>
+
+  <rect x="250" y="325" width="150" height="40" class="side" rx="2"/>
+  <text x="325" y="345" text-anchor="middle">Medium: 11</text>
+  <text x="325" y="358" text-anchor="middle" class="count">include candidate</text>
+
+  <rect x="420" y="325" width="150" height="40" class="side" rx="2"/>
+  <text x="495" y="345" text-anchor="middle">Low: 22</text>
+  <text x="495" y="358" text-anchor="middle" class="count">manual check</text>
+
+  <rect x="540" y="380" width="190" height="95" class="exclude" rx="2"/>
+  <text x="635" y="400" text-anchor="middle" class="count">Excluded by rule</text>
+  <text x="635" y="415" text-anchor="middle" class="count">n=0</text>
+  <text x="635" y="435" text-anchor="middle" class="count" font-size="10">(low relevance score)</text>
+  <text x="635" y="455" text-anchor="middle" class="count">Manual check: 0</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="400" y1="490" x2="400" y2="520" class="arrow"/>
+
+  <!-- Phase 3: Eligibility -->
+  <rect x="50" y="520" width="700" height="150" class="box" rx="4"/>
+  <text x="370" y="545" text-anchor="middle" class="phase">Eligibility</text>
+
+  <text x="80" y="575">Full-text sought for retrieval: n=68</text>
+
+  <rect x="80" y="590" width="240" height="45" class="side" rx="2"/>
+  <text x="200" y="610" text-anchor="middle">OA full-text available: 0</text>
+  <text x="200" y="626" text-anchor="middle" class="count">no download needed</text>
+
+  <rect x="420" y="590" width="240" height="45" class="side" rx="2"/>
+  <text x="540" y="610" text-anchor="middle">OA unavailable: 60</text>
+  <text x="540" y="626" text-anchor="middle" class="count">manual retrieval needed</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="400" y1="670" x2="400" y2="700" class="arrow"/>
+
+  <!-- Phase 4: Included -->
+  <rect x="150" y="700" width="500" height="80" class="box" rx="4" stroke-width="3"/>
+  <text x="400" y="728" text-anchor="middle" class="phase">Included in Review</text>
+  <text x="400" y="755" text-anchor="middle" font-size="18" font-weight="bold">
+    Final candidates: n=46
+  </text>
+
+  <!-- Footer -->
+  <text x="400" y="850" text-anchor="middle" class="count">
+    Design Review Workflow v0.3.0 | PRISMA 2020 Flow Diagram (adapted)
+  </text>
+</svg>

@@ -1,0 +1,241 @@
+{
+  "batch_id": "BATCH-01-PILOT",
+  "pilot_version": "v0.5.1",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 5,
+  "papers_with_abstract_only": 5,
+  "papers_metadata_only": 0,
+  "url_access_result": "ALL_URLS_BLOCKED",
+  "url_access_note": "All 5 OA PDF URLs were attempted but could not be accessed due to network restrictions (MDPI, ASME, Cambridge domains blocked). Per protocol, all papers downgraded to abstract_only reading.",
+  "notes": "All 5 papers have OA URLs but no pre-extracted full text. AI attempted URL access — ALL BLOCKED. All papers downgraded to abstract_only. Claims based strictly on abstracts provided in the prompt. No full-text claims made.",
+  "records": [
+    {
+      "literature_id": "LIT-01-01",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "full_text_url_available__downgraded_to_abstract",
+      "reading_level_note": "OA PDF URL (asmedigitalcollection.asme.org) could not be accessed — network blocked. Downgraded to abstract_only. Reading based solely on the 1845-character abstract provided in the prompt. URL not accessible — downgraded to abstract_only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "summary_2_3_sentences": "This paper proposes a design method to improve end-of-use (EOU) product value recovery for circular economy. The method uses optimization of EOU component flows to determine reuse/recycling/disposal scenarios, Pareto analysis to rank joints by detachment cost, AHP for joint candidate selection, and a value-based recycling indicator for material selection. A hard disk drive case study demonstrates the method's application.",
+      "methodology_extracted": "Product EOU scenario optimization for component flow allocation; Pareto analysis for joint detachment cost ranking; Analytic Hierarchy Process (AHP) for joint candidate selection; value-based recycling indicator development; heuristic-based module reconfiguration for disassembly access. Case study: hard disk drive.",
+      "key_findings": [
+        "Product EOU value recovery is economically constrained by design decisions made during product development",
+        "Pareto analysis effectively identifies joints with highest detachment cost for replacement prioritization",
+        "AHP enables multi-criteria trade-off analysis for disassembly-oriented joint selection",
+        "A value-based recycling indicator can measure module recyclability and evaluate material selection design suggestions"
+      ],
+      "limitations_identified": [
+        "Single case study (hard disk drive) limits generalizability",
+        "Abstract does not report quantitative results of the EOU optimization"
+      ],
+      "relevance_to_sustainable_industrial_design": "Directly contributes a DfD (Design for Disassembly) methodology for circular product design. Addresses the designer's role in enabling EOU value recovery — a core concern in sustainable industrial design. Relevant to 'Design for disassembly' and 'material circularity' keyword clusters.",
+      "evidence_claims": [
+        {
+          "claim": "Economic viability of EOU product recycling is significantly affected by designers' decisions during product design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.75,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Low economic return of EOU value recovery is a major barrier in circular product design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.7,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "The proposed method optimizes EOU component flows to allocate modules for reuse, recycling, or disposal",
+          "evidence_level": "abstract_only",
+          "confidence": 0.6,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Pareto analysis and AHP are combined for joint selection from a disassembly perspective",
+          "evidence_level": "abstract_only",
+          "confidence": 0.6,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": false,
+      "manual_check_reason": ""
+    },
+    {
+      "literature_id": "LIT-01-02",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "full_text_url_available__downgraded_to_abstract",
+      "reading_level_note": "OA URL (cambridge.org) could not be accessed — network blocked. Downgraded to abstract_only. Reading based solely on the 607-character abstract provided in the prompt. URL not accessible — downgraded to abstract_only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "summary_2_3_sentences": "This paper investigates the relevance of product-centric circularity indicators for product design contexts. Through reviewing eco-design tools, critically analyzing micro-level circularity indicators, and conducting a workshop testing four indicators on an industrial product, the authors map the indicators onto the engineering design process and position them among eco-design tools.",
+      "methodology_extracted": "Review of eco-design tools; critical analysis of circularity indicators at the micro level of CE implementation; workshop experiment with four circularity indicators applied to improve an industrial product's circularity performance. Mapping of indicators onto the engineering design and development process.",
+      "key_findings": [
+        "Four tool-based circularity indicators were tested and mapped onto the engineering design and development process",
+        "Product-centric circularity indicators are positioned among the pool of main eco-design tools"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — sample size and specific circularity indicators tested not verifiable",
+        "Workshop results and quantitative findings not available from abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Directly addresses the gap between circularity indicators and product design practice. Provides evidence on which indicators are usable in design workflows — critical for the 'circular product design' and 'design tool' dimensions of the review.",
+      "evidence_claims": [
+        {
+          "claim": "Product-centric circularity indicators are relevant to product design contexts",
+          "evidence_level": "abstract_only",
+          "confidence": 0.65,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Circularity indicators can be mapped onto the engineering design and development process",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Four tool-based circularity indicators were positioned among the pool of main eco-design tools through workshop testing",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract does not name the specific four circularity indicators tested, nor the industrial product used. These details are needed for evidence synthesis. Workshop results not verifiable from abstract alone."
+    },
+    {
+      "literature_id": "LIT-01-03",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "full_text_url_available__downgraded_to_abstract",
+      "reading_level_note": "OA URL (mdpi.com) could not be accessed — network blocked. Downgraded to abstract_only. Reading based solely on the 1352-character abstract provided in the prompt. URL not accessible — downgraded to abstract_only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "summary_2_3_sentences": "This paper presents insights from a 3-year repair-integrated design education assignment at Linkoping University's master's design course. Based on 52 student repair projects and focus group analysis, 12 insights were developed around concepts of brokenness, designed repair, and repair-worthy objects. The paper demonstrates that repair practices enable novice designers to develop circular design competencies.",
+      "methodology_extracted": "Three-year educational intervention (master's design course, Linkoping University); 52 student repair projects with diverse product range; focus group sessions for qualitative data collection; thematic analysis yielding 12 insights.",
+      "key_findings": [
+        "52 repair projects covering diverse products were developed over 3 years in design education",
+        "Focus groups yielded 12 insights including concepts of brokenness, designed repair, and repair-worthy objects",
+        "Repair practices constitute complex sites of learning, technical skill, and knowledge development",
+        "Integrating repair into design education enables novice designers to become competent in circular design"
+      ],
+      "limitations_identified": [
+        "Single-institution study (Linkoping University) — transferability to other design programs unknown",
+        "Abstract-only reading — full 12 insights and their details not accessible",
+        "No quantitative assessment of learning outcomes reported in abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Directly relevant to design education for sustainability and 'design for repair' / 'repairability' keyword clusters. Provides evidence that repair can be taught as a circular design strategy in industrial/product design education.",
+      "evidence_claims": [
+        {
+          "claim": "Integration of repair into product design education produces learning outcomes related to sustainability and circular design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.7,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Over 3 years, 52 repair projects covering diverse products were successfully completed by students",
+          "evidence_level": "abstract_only",
+          "confidence": 0.65,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Focus group analysis yielded 12 distinct insights about repair in design education",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Repair practices enable novice designers to become competent in circular design",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "The 12 specific insights are named but their detailed content is not available from the abstract. For evidence synthesis, the full list and descriptions of these insights would be valuable. Quantitative data on learning outcomes not available."
+    },
+    {
+      "literature_id": "LIT-01-04",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "full_text_url_available__downgraded_to_abstract",
+      "reading_level_note": "OA URL (mdpi.com) could not be accessed — network blocked. CRITICAL: The abstract in the prompt was TRUNCATED (ends with '[...]'). Only partial abstract available — approximately 178 characters. This severely limits reading. URL not accessible — downgraded to abstract_only with INCOMPLETE abstract.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "summary_2_3_sentences": "This paper discusses how product design and development is rapidly changing due to sustainability and circular economy constraints. The abstract was truncated in the prompt ('[...]'), so the full scope, methodology, and findings are UNKNOWN from abstract alone. Only the opening statement is available: 'The design and development of products for daily use is rapidly changing due to the new constraints derived by the paradigms of sustainability and the circular economy (CE).'",
+      "methodology_extracted": "UNKNOWN — abstract truncated. Methodology not available from the 178-character partial abstract.",
+      "key_findings": [
+        "UNKNOWN — abstract truncated. No findings extractable from partial abstract."
+      ],
+      "limitations_identified": [
+        "INCOMPLETE ABSTRACT — the abstract in the batch_01 prompt was truncated with '[...]'. Cannot assess paper content.",
+        "URL not accessible — full text cannot be verified."
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only ('Product Eco-Design in the Era of the Circular Economy') and the partial abstract opening, this paper appears highly relevant. However, the truncated abstract means the actual contribution cannot be assessed without the full abstract or full text.",
+      "evidence_claims": [
+        {
+          "claim": "Product design and development is rapidly changing due to sustainability and circular economy constraints",
+          "evidence_level": "abstract_only",
+          "confidence": 0.4,
+          "source_location": "abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "CRITICAL: Abstract was TRUNCATED in the batch prompt. This paper needs a complete abstract before it can be meaningfully read. The title suggests high relevance ('Product Eco-Design in the Era of the Circular Economy'), but the truncated abstract prevents any substantive claims. Recommend obtaining the full abstract or full text before using this paper for evidence."
+    },
+    {
+      "literature_id": "LIT-01-05",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "full_text_url_available__downgraded_to_abstract",
+      "reading_level_note": "OA URL (mdpi.com) could not be accessed — network blocked. Downgraded to abstract_only. Reading based solely on the 1205-character abstract provided in the prompt. URL not accessible — downgraded to abstract_only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "summary_2_3_sentences": "This study investigates the impact of emotional design and sustainable product design on user experience and satisfaction. Using questionnaire-based user satisfaction analysis, it builds a BP neural network optimization model that integrates emotional and sustainable design parameters. The model achieved over 95% accuracy in predicting user satisfaction for different design schemes, demonstrating the importance of design parameters in product design optimization.",
+      "methodology_extracted": "Questionnaire-based user satisfaction analysis; BP neural network model construction; data standardization of emotional design and sustainable design parameter tables; analysis of product models to determine design parameter impacts on satisfaction indicators.",
+      "key_findings": [
+        "BP neural network optimization model integrating emotional and sustainable design achieved over 95% accuracy in predicting user satisfaction",
+        "Rate of change in each design parameter significantly impacts satisfaction for each product indicator",
+        "Design parameters from both emotional design and sustainable product design are important in product design optimization"
+      ],
+      "limitations_identified": [
+        "Abstract-only reading — sample size, specific products analyzed, and BP network architecture details unknown",
+        "Questionnaire-based satisfaction data may be subjective",
+        "No comparison with alternative optimization methods reported in abstract"
+      ],
+      "relevance_to_sustainable_industrial_design": "Addresses integration of sustainable product design with emotional design in a quantitative optimization framework. Relevant to the 'product design optimization' and 'sustainable product design' dimensions. The BP neural network approach provides a potentially transferable methodology for other sustainable design parameter optimization problems.",
+      "evidence_claims": [
+        {
+          "claim": "BP neural network optimization model combining emotional design and sustainable product design achieved over 95% prediction accuracy",
+          "evidence_level": "abstract_only",
+          "confidence": 0.55,
+          "source_location": "abstract",
+          "needs_manual_check": true
+        },
+        {
+          "claim": "Emotional design and sustainable product design parameters significantly impact user satisfaction indicators",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        },
+        {
+          "claim": "Rate of change in design parameters is important for product design optimization outcomes",
+          "evidence_level": "abstract_only",
+          "confidence": 0.5,
+          "source_location": "abstract",
+          "needs_manual_check": false
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "The 95% accuracy claim needs verification against the full paper's results section. Questionnaire methodology details, sample demographics, and specific product types analyzed are unknown from abstract alone. The BP neural network architecture and training validation approach cannot be verified."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "batch_id": "BATCH-05",
+  "pilot_version": "v0.5.2",
+  "reading_date": "2026-06-28",
+  "total_papers": 5,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 5,
+  "papers_downgraded_to_abstract": 0,
+  "papers_weak_abstract_only": 0,
+  "papers_metadata_only": 5,
+  "url_access_result": "ALL_URLS_BLOCKED",
+  "url_access_note": "All OA PDF URLs could not be accessed due to network restrictions. Papers downgraded per abstract quality.",
+  "notes": "v0.5.2 batch processing. URLs blocked → all papers processed at abstract/weak/metadata level. No full-text claims.",
+  "records": [
+    {
+      "literature_id": "LIT-05-01",
+      "corrected_ai_reading_level": "metadata_only",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Routledge Handbook of Sustainable Product Design'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Routledge Handbook of Sustainable Product Design'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Routledge Handbook of Sustainable Product Design' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-05-02",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Data-driven smart product design, smart service design, and smart product-service system design – A comprehensive review'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Data-driven smart product design, smart service design, and smart product-service system design – A '. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Data-driven smart product design, smart service design, and smart product-service system design – A ' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-05-03",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Metal Product Design Strategy According to the Principles of Circular Economy'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Metal Product Design Strategy According to the Principles of Circular Economy'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Metal Product Design Strategy According to the Principles of Circular Economy' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-05-04",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'The impact of Eco-Design strategies in improving Industrial Product Lifecycle'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'The impact of Eco-Design strategies in improving Industrial Product Lifecycle'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'The impact of Eco-Design strategies in improving Industrial Product Lifecycle' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    },
+    {
+      "literature_id": "LIT-05-05",
+      "corrected_ai_reading_level": "full_text_url_available",
+      "reading_level_used": "metadata_only",
+      "reading_level_note": "Abstract is empty (stored as 'nan' in source data). Only title and metadata available. URL access blocked. This paper CANNOT be used for substantive claims — trend statistics only.",
+      "url_access_attempted": true,
+      "url_access_successful": false,
+      "abstract_quality": "empty",
+      "summary_2_3_sentences": "Title: 'Sustainable Product Design Enabling Circular Economy'. Abstract unavailable in source data. The paper's content, methodology, and findings are UNKNOWN. This record is metadata_only and cannot contribute substantive evidence.",
+      "methodology_extracted": "UNKNOWN — abstract empty, URL blocked",
+      "key_findings": [],
+      "limitations_identified": [
+        "Abstract unavailable in source data — paper content cannot be assessed",
+        "URL blocked — full text cannot be accessed"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title only: 'Sustainable Product Design Enabling Circular Economy'. The title suggests relevance to sustainable/industrial design, but without abstract or full text, the actual contribution cannot be determined.",
+      "evidence_claims": [
+        {
+          "claim": "Paper titled 'Sustainable Product Design Enabling Circular Economy' exists in the literature but its abstract and full text are not accessible",
+          "evidence_level": "metadata_only",
+          "confidence": 0.3,
+          "source_location": "cannot_verify",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "Abstract is EMPTY in source data. Title suggests relevance to sustainable/industrial design, but actual contribution cannot be assessed. Manual check required before ANY use."
+    }
+  ]
+}

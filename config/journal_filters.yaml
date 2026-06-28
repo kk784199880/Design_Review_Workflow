@@ -1,0 +1,63 @@
+# Journal filter configuration
+# Design-related SSCI/AHCI/Scopus journals for targeting
+
+# Target databases
+target_indexes:
+  - "SSCI"
+  - "AHCI"
+  - "Scopus"
+  - "ESCI"
+
+# Design education & methodology journals
+design_journals:
+  core:
+    - "Design Studies"
+    - "International Journal of Design"
+    - "Design Issues"
+    - "CoDesign"
+    - "Journal of Design Research"
+    - "Design Science"
+    - "She Ji: The Journal of Design, Economics, and Innovation"
+    - "The Design Journal"
+    - "Journal of Engineering Design"
+    - "Research in Engineering Design"
+
+  education:
+    - "Design and Technology Education"
+    - "International Journal of Technology and Design Education"
+    - "Art, Design & Communication in Higher Education"
+    - "Journal of Design and Technology Education"
+    - "Design Education"
+    - "Innovations in Education and Teaching International"
+
+  hci_technology:
+    - "Computers in Human Behavior"
+    - "Behaviour & Information Technology"
+    - "International Journal of Human-Computer Studies"
+    - "Human-Computer Interaction"
+    - "ACM Transactions on Computer-Human Interaction"
+    - "International Journal of Human-Computer Interaction"
+    - "Computers & Education"
+    - "Educational Technology Research and Development"
+    - "British Journal of Educational Technology"
+
+  creativity:
+    - "Creativity Research Journal"
+    - "Thinking Skills and Creativity"
+    - "Psychology of Aesthetics, Creativity, and the Arts"
+    - "Creativity and Innovation Management"
+    - "Journal of Creative Behavior"
+
+  general_design:
+    - "Design Management Journal"
+    - "Design Management Review"
+    - "Journal of Design, Business & Society"
+    - "Fashion and Textiles"
+    - "Fashion Practice"
+
+# Filter settings
+filters:
+  min_citation_count: 0  # No minimum for scoping reviews
+  peer_reviewed_only: true
+  language: ["en"]  # English primary; add "zh" for Chinese
+  exclude_predatory: true

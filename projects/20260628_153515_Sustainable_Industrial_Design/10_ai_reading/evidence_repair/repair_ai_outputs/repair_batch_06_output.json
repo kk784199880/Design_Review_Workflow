@@ -1,0 +1,48 @@
+{
+  "batch_id": "REPAIR-BATCH-06",
+  "repair_version": "v0.5.4",
+  "reading_date": "2026-06-28",
+  "total_papers": 1,
+  "papers_with_local_full_text": 0,
+  "papers_with_url_only": 0,
+  "papers_with_abstract_only": 1,
+  "papers_metadata_only": 0,
+  "url_access_result": "NOT_ATTEMPTED",
+  "url_access_note": "All records use recovered abstracts from OpenAlex API. No URL access attempted for this repair batch.",
+  "evidence_source_version": "v0.5.4_repaired",
+  "notes": "Repair batch 06: 1 records with abstracts recovered via OpenAlex API (v0.5.3). All readings are abstract_only. No full text available.",
+  "records": [
+    {
+      "literature_id": "REPAIR-06-01",
+      "corrected_ai_reading_level": "weak_abstract_only",
+      "reading_level_used": "weak_abstract_only__via_openalex",
+      "reading_level_note": "Abstract recovered via OpenAlex API inverted index but only 73 chars — essentially only a metadata header. Extremely limited. No full text available.",
+      "url_access_attempted": false,
+      "url_access_successful": false,
+      "recovery_source": "openalex_inverted_index_short",
+      "recovery_confidence": 0.55,
+      "summary_2_3_sentences": "This paper addresses material circulation and designing process in upcycling design product life cycle. The recovered abstract contains only a metadata line ('2018-2019 > Academic research: refereed > Publication in refereed journal') with no substantive content. The paper's actual contribution, methodology, and findings cannot be assessed from this abstract.",
+      "methodology_extracted": "UNKNOWN — recovered abstract contains only metadata header. Methodology cannot be determined from the 73-character abstract.",
+      "key_findings": [
+        "UNKNOWN — recovered abstract too short (73 chars) to extract any findings"
+      ],
+      "limitations_identified": [
+        "CRITICAL: Recovered abstract is only 73 chars — essentially a metadata header, not an abstract",
+        "Cannot assess paper content, methodology, findings, or relevance",
+        "This record should be treated as near-metadata_only"
+      ],
+      "relevance_to_sustainable_industrial_design": "Based on title ('Re-Envisioning Material Circulation and Designing Process in Upcycling Design Product Life Cycle'), the paper appears potentially relevant to 'upcycling design' and 'material circulation' clusters. However, the minimal abstract prevents any meaningful assessment.",
+      "evidence_claims": [
+        {
+          "claim": "This paper addresses material circulation and upcycling design product life cycle (based on title only)",
+          "evidence_level": "abstract_only",
+          "confidence": 0.2,
+          "source_location": "recovered_abstract",
+          "needs_manual_check": true
+        }
+      ],
+      "needs_manual_check": true,
+      "manual_check_reason": "CRITICAL: Abstract is essentially a metadata header (73 chars). This record should be treated as near-metadata_only. The single claim is based on title only with minimal confidence."
+    }
+  ]
+}
